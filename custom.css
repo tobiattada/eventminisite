@@ -95,3 +95,7 @@
   width: 100%;
   box-sizing: border-box;
 }
+
+.event-details .panel .hr-group h6 b {
+  color: var(--color-primary-dark);
+}
