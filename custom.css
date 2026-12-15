@@ -1,8 +1,12 @@
 /* Add new styles and overrides here. Loaded after styles.css. */
 
 /* Accordion groups created by hr-groups.js (each former <hr> section) */
+.event-details .panel .hr-group {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
 .event-details .panel .hr-group + .hr-group {
   margin-top: 20px;
-  padding-top: 20px;
-  border-top: 1px solid var(--color-tint);
 }
