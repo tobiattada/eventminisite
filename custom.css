@@ -19,3 +19,79 @@
   font-weight: 300;
   color: var(--color-text);
 }
+
+/* ==========================================================================
+   ACCORDION AS TABS (.event-details)
+   Headers sit side by side as pill tabs; the open panel shows below them.
+   Open/close behavior is still the platform's (active class + max-height),
+   with accordion-single.js keeping one panel open at a time.
+   ========================================================================== */
+.event-details .component-accordion {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  row-gap: 0;
+  align-items: flex-start;
+}
+
+/* Headers and panels become direct flex items: tabs first, panels below */
+.event-details .component-accordion > .block {
+  display: contents;
+}
+
+/* Tab = outline pill (same look as .button-primary-outline) */
+.event-details .component-accordion .accordion-heading {
+  order: 1;
+  flex: 0 0 auto;
+  width: auto !important;
+  margin: 0 0 10px !important;
+  padding: 12px 24px !important;
+  box-sizing: border-box;
+  border: 3px solid var(--color-primary) !important;
+  border-radius: 30px !important;
+  background: transparent !important;
+  color: var(--color-primary) !important;
+  font-family: "Outfit", sans-serif;
+  font-weight: 600 !important;
+  font-size: 18px !important;
+  line-height: 27px !important;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* No plus/minus icon */
+.event-details .component-accordion .accordion-heading::before,
+.event-details .component-accordion .accordion-heading::after,
+.event-details .component-accordion .block::before,
+.event-details .component-accordion .block::after {
+  content: none !important;
+  display: none !important;
+  background-image: none !important;
+}
+
+.event-details .component-accordion .accordion-heading:hover {
+  border-color: var(--color-accent) !important;
+  color: var(--color-accent) !important;
+}
+
+/* Open tab = filled pill (same look as .button-primary) */
+.event-details .component-accordion .accordion-heading.active {
+  background: var(--color-primary) !important;
+  color: var(--color-bg-lighter) !important;
+}
+
+.event-details .component-accordion .accordion-heading.active:hover {
+  background: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+  color: var(--color-bg-light) !important;
+}
+
+/* Panels: full-width row under the tabs */
+.event-details .component-accordion .panel {
+  order: 2;
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+}

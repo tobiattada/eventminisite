@@ -4,6 +4,7 @@
  * inside .event-details:
  *   1. The first accordion opens automatically on load.
  *   2. Opening one header closes the others (only one open at a time).
+ *   3. The open header can't be clicked closed, so one panel is always open.
  *
  * It does not change the HTML or the open/close animation. To open or close a
  * header it clicks it, so the platform's own code does the work
@@ -24,6 +25,17 @@
     busy = true;
     try { h.click(); } finally { busy = false; }
   }
+
+  // Block closing: a click on the already-open header is stopped before the
+  // platform's handler sees it (capture phase), so nothing toggles.
+  document.addEventListener('click', function (e) {
+    if (busy) return;
+    var h = e.target.closest && e.target.closest(CONTAINER + ' ' + HEADING);
+    if (h && h.classList.contains(ACTIVE)) {
+      e.stopPropagation();
+      e.preventDefault();
+    }
+  }, true);
 
   // Close every other header in the same accordion group.
   document.addEventListener('click', function (e) {
@@ -49,7 +61,9 @@
 
     // If the platform's handler wasn't ready yet, open it ourselves.
     setTimeout(function () {
-      if (first.classList.contains(ACTIVE)) return;
+      // Skip if anything is already open (e.g. the platform opened it, or the
+      // visitor clicked another header in the meantime).
+      if (headingsOf(container).some(function (x) { return x.classList.contains(ACTIVE); })) return;
       var panel = (first.parentElement || container).querySelector(PANEL);
       first.classList.add(ACTIVE);
       if (panel) panel.style.maxHeight = panel.scrollHeight + 'px';
