@@ -99,3 +99,52 @@
 .event-details .panel .hr-group h6 b {
   color: var(--color-primary-dark);
 }
+
+/* ==========================================================================
+   HR-GROUP SLIDE TOGGLE (accrd.js)
+   An element with class "accrd" opens/closes the blockquote right after it.
+   ========================================================================== */
+.event-details .hr-group blockquote {
+  max-height: 0;
+  overflow: hidden;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  transition: max-height 0.3s ease, margin 0.3s ease, padding 0.3s ease;
+}
+
+.event-details .hr-group blockquote.is-open {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.event-details .hr-group .accrd {
+  cursor: pointer;
+}
+
+/* Down/up caret next to the trigger (only once a blockquote follows it) */
+.event-details .hr-group .accrd[data-accrd]::after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 10px;
+  margin-bottom: 3px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);          /* points down */
+  transition: transform 0.3s ease;
+}
+
+.event-details .hr-group .accrd[data-accrd="open"]::after {
+  margin-bottom: -3px;
+  transform: rotate(-135deg);        /* points up */
+}
+
+.event-details .hr-group .accrd:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
