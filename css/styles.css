@@ -4,6 +4,11 @@
    SITE STYLES — edit directly, no build step.
    Change the brand values below to restyle the whole site.
    Add new rules in custom.css (loaded after this file) or at the bottom here.
+
+   CONTENTS (search for the heading text to jump to a section):
+   Animations · Base / Layout Resets · Typography · Buttons · Footer ·
+   Navigation · Home Page · Modals · Our Work · Page-Specific Styles ·
+   Features · Callouts & Inspiration Blocks · Posts / Basic Header · Accordion
    ========================================================================== */
 :root {
   --color-primary: #1E3EAF;
@@ -15,6 +20,9 @@
   --color-tint: #D2E9FF;
 }
 
+/* ==========================================================================
+   ANIMATIONS
+   ========================================================================== */
 @keyframes fadeInAnimation {
   0% {
     opacity: 0;
@@ -23,6 +31,9 @@
     opacity: 1;
   }
 }
+/* ==========================================================================
+   BASE / LAYOUT RESETS (grid, utilities, visibility helpers)
+   ========================================================================== */
 h1, h2, h3, h4, h5, h6, p {
   font-variant-ligatures: none;
 }
@@ -193,6 +204,9 @@ footer, footer section {
   display: none;
 }
 
+/* ==========================================================================
+   TYPOGRAPHY (headings, paragraphs, eyebrows, links, arrow/back/external buttons)
+   ========================================================================== */
 h1 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
@@ -805,6 +819,9 @@ b mark, mark b {
   background-color: transparent !important;
 }
 
+/* ==========================================================================
+   BUTTONS
+   ========================================================================== */
 .arrow-link a {
   position: relative;
   background-color: var(--color-primary);
@@ -2104,6 +2121,9 @@ b mark, mark b {
   fill: var(--color-bg-lighter);
 }
 
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
 footer.page-footer .rich-text *, footer.page-footer * {
   color: var(--color-bg-light);
 }
@@ -2398,6 +2418,9 @@ footer.page-footer .footer-section .flex-item a:hover {
   opacity: 1;
 }
 
+/* ==========================================================================
+   NAVIGATION
+   ========================================================================== */
 .navbar {
   background-color: #ffffff;
   color: var(--color-primary);
@@ -3482,6 +3505,9 @@ a.search-toggle {
     transform: translateY(0);
   }
 }
+/* ==========================================================================
+   HOME PAGE
+   ========================================================================== */
 .home-hero .row-has-promo .item-count-1 .component-class-promo {
   height: 35vh;
   position: relative;
@@ -3819,6 +3845,9 @@ a.search-toggle {
   }
 }
 
+/* ==========================================================================
+   MODALS
+   ========================================================================== */
 .modals {
   padding-top: 0px !important;
   padding-bottom: 0px !important;
@@ -4363,6 +4392,9 @@ a.search-toggle {
   display: flex !important;
 }
 
+/* ==========================================================================
+   OUR WORK
+   ========================================================================== */
 .our-work-header {
   width: 100%;
   box-sizing: border-box;
@@ -4728,6 +4760,9 @@ ul.stats-main.col2 li {
   gap: 10px;
 }
 
+/* ==========================================================================
+   PAGE-SPECIFIC STYLES & COMPONENTS (largest section)
+   ========================================================================== */
 .page-main.error-page {
   height: 45vh;
 }
@@ -10184,6 +10219,9 @@ div.two-videos {
   direction: rtl;
 }
 
+/* ==========================================================================
+   FEATURES
+   ========================================================================== */
 .features-4-up {
   box-sizing: border-box;
   padding: 30px 20px;
@@ -11511,6 +11549,9 @@ div.two-videos {
   object-fit: cover;
 }
 
+/* ==========================================================================
+   CALLOUTS & INSPIRATION BLOCKS
+   ========================================================================== */
 .callout {
   box-sizing: border-box;
   padding: 30px 20px;
@@ -15259,6 +15300,9 @@ div.two-videos {
   }
 }
 
+/* ==========================================================================
+   POSTS / BASIC HEADER
+   ========================================================================== */
 .basic-header .col-12 {
   display: grid;
   gap: 20px;
@@ -16890,6 +16934,9 @@ div.two-videos {
   border-radius: 24px;
 }
 
+/* ==========================================================================
+   ACCORDION (public policy page)
+   ========================================================================== */
 @media (min-width: 1024px) {
   .accordion-widget {
     box-sizing: border-box;
