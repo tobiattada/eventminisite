@@ -10,3 +10,12 @@
 .event-details .panel .hr-group + .hr-group {
   margin-top: 20px;
 }
+
+.event-details .panel .hr-group h5 {
+  color: var(--color-primary);
+}
+
+.event-details .panel .hr-group h6 {
+  font-weight: 300;
+  color: var(--color-text);
+}
