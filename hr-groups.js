@@ -1,6 +1,6 @@
 /*
  * hr-groups.js
- * Inside accordion panels, treats each <hr> as a divider and wraps the content
+ * Inside .event-details accordion panels, treats each <hr> as a divider and wraps the content
  * between dividers in <div class="hr-group">, so each group can be styled.
  *
  * Before:  <div class="panel rich-text"><hr><p>A</p><p>B</p><hr><p>C</p></div>
@@ -14,7 +14,7 @@
  */
 (function () {
   // Which containers to process. Add selectors here if needed.
-  var PANEL_SELECTOR = '.panel.rich-text';
+  var PANEL_SELECTOR = '.event-details .panel.rich-text';
   var GROUP_TAG = 'div';            // change to 'li' only if you also wrap groups in a <ul>
   var GROUP_CLASS = 'hr-group';
 
