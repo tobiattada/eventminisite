@@ -146,3 +146,7 @@
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
 }
+
+.faq h5 {
+  border-bottom: 1px solid #000000;
+}
