@@ -182,3 +182,26 @@
   text-align: right;
   direction: rtl;
 }
+
+/* .faqs accordion headings: caret instead of the platform's plus/minus icon.
+   Points down when closed, up when open (.active). */
+.faqs .component-accordion .accordion-heading:after {
+  content: "" !important;
+  float: right;
+  width: 8px;
+  height: 8px;
+  margin-left: 5px;
+  margin-top: 0.45em;
+  border-right: 2px solid #777;
+  border-bottom: 2px solid #777;
+  background: none;
+  font-size: 0;
+  transform: rotate(45deg);
+  transition: transform 0.3s ease, margin 0.3s ease;
+}
+
+.faqs .component-accordion .accordion-heading.active:after {
+  content: "" !important;
+  margin-top: 0.8em;
+  transform: rotate(-135deg);
+}
