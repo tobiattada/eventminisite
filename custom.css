@@ -150,3 +150,26 @@
 .faq h5 {
   border-bottom: 1px solid #000000;
 }
+
+/* .faq accordion headings: same as the original p-bold mixin (Outfit 600, body text color).
+   The mixin leaves font-size/line-height unset, so the heading keeps its current size. */
+.faq .accordion-heading {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: var(--color-text);
+}
+
+.faq .accordion-heading strong,
+.faq .accordion-heading em,
+.faq .accordion-heading b {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.faq .accordion-heading.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
