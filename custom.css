@@ -211,3 +211,7 @@
 .faqs .component-accordion .block {
   border-bottom: none !important;
 }
+
+.faqs .panel .rich-text {
+  margin-bottom: 20px;
+}
