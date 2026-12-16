@@ -215,3 +215,7 @@
 .faqs .panel .rich-text {
   margin-bottom: 20px;
 }
+
+.donor-quote .row .col-12 .component-image div.has-ratio-image {
+  overflow: visible !important;
+}
