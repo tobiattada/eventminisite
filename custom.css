@@ -151,13 +151,22 @@
   border-bottom: 1px solid #000000;
 }
 
-/* .faq accordion headings: same as the original p-bold mixin (Outfit 600, body text color).
-   The mixin leaves font-size/line-height unset, so the heading keeps its current size. */
+/* .faq accordion headings: paragraph styles (size, line-height) plus the p-bold
+   mixin (Outfit 600, body text color). */
 .faq .accordion-heading {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
   letter-spacing: 0%;
   color: var(--color-text);
+}
+
+@media (min-width: 1024px) {
+  .faq .accordion-heading {
+    font-size: 18px;
+    line-height: 27px;
+  }
 }
 
 .faq .accordion-heading strong,
