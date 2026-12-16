@@ -7542,10 +7542,227 @@ ul.stats-main.col2 li {
   direction: rtl;
 }
 
+.bg-lighter {
+  box-sizing: border-box;
+  padding: 30px 20px;
+  background-color: #F9F9F9;
+}
+@media (min-width: 768px) {
+  .bg-lighter {
+    padding: 30px 30px;
+  }
+}
+@media (min-width: 1024px) {
+  .bg-lighter {
+    padding: 50px 60px;
+  }
+}
+@media (min-width: 1300px) {
+  .bg-lighter {
+    padding: 60px 80px;
+  }
+}
+@media (min-width: 1500px) {
+  .bg-lighter {
+    padding: 60px 10%;
+  }
+}
+.bg-lighter .rich-text h1 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: 0%;
+  color: var(--color-primary);
+  text-align: center;
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text h1 {
+    font-size: 70px;
+    line-height: 91px;
+  }
+}
+.bg-lighter .rich-text h1.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text h2 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 42px;
+  letter-spacing: 0%;
+  color: var(--color-primary);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text h2 {
+    font-size: 60px;
+    line-height: 78px;
+  }
+}
+.bg-lighter .rich-text h2.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text h3 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: var(--color-primary);
+}
+.bg-lighter .rich-text h3.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text h3 {
+    font-size: 45px;
+  }
+}
+.bg-lighter .rich-text h4 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: var(--color-primary);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text h4 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+}
+.bg-lighter .rich-text h4.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text h5 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0%;
+  color: var(--color-primary-dark);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text h5 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+.bg-lighter .rich-text h5.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text h6 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: var(--color-primary-dark);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text h6 {
+    font-size: 20px;
+    line-height: 26px;
+  }
+}
+.bg-lighter .rich-text h6.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 700;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text p {
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: var(--color-text);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+.bg-lighter .rich-text p strong, .bg-lighter .rich-text p em, .bg-lighter .rich-text p b {
+  font-weight: 600;
+  color: var(--color-text);
+}
+.bg-lighter .rich-text p.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text p.large {
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0;
+  color: var(--color-text);
+}
+.bg-lighter .rich-text p.large strong, .bg-lighter .rich-text p.large em, .bg-lighter .rich-text p.large b {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text p.large {
+    font-size: 24px;
+  }
+}
+.bg-lighter .rich-text p.large.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 400;
+  text-align: right;
+  direction: rtl;
+}
+.bg-lighter .rich-text p.eyebrow {
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: var(--color-primary);
+}
+@media (min-width: 1024px) {
+  .bg-lighter .rich-text p.eyebrow {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+.bg-lighter .rich-text p.eyebrow strong, .bg-lighter .rich-text p.eyebrow em, .bg-lighter .rich-text p.eyebrow b {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+.bg-lighter .rich-text p.eyebrow.hebrew {
+  font-family: "Noto Sans Hebrew", sans-serif !important;
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+
 .bg-white {
   box-sizing: border-box;
   padding: 30px 20px;
-  background-color: #ffffff;
+  background-color: #FDFDFD;
 }
 @media (min-width: 768px) {
   .bg-white {
