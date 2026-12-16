@@ -147,13 +147,13 @@
   outline-offset: 3px;
 }
 
-.faq h5 {
+.faqs h5 {
   border-bottom: 1px solid #000000;
 }
 
-/* .faq accordion headings: paragraph styles (size, line-height) plus the p-bold
+/* .faqs accordion headings: paragraph styles (size, line-height) plus the p-bold
    mixin (Outfit 600, body text color). */
-.faq h3.accordion-heading {
+.faqs h3.accordion-heading {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 16px;
@@ -163,20 +163,20 @@
 }
 
 @media (min-width: 1024px) {
-  .faq h3.accordion-heading {
+  .faqs h3.accordion-heading {
     font-size: 18px;
     line-height: 27px;
   }
 }
 
-.faq h3.accordion-heading strong,
-.faq h3.accordion-heading em,
-.faq h3.accordion-heading b {
+.faqs h3.accordion-heading strong,
+.faqs h3.accordion-heading em,
+.faqs h3.accordion-heading b {
   font-weight: 600;
   color: var(--color-text);
 }
 
-.faq h3.accordion-heading.hebrew {
+.faqs h3.accordion-heading.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
