@@ -149,6 +149,8 @@
 
 .faqs h5 {
   border-bottom: 1px solid #000000;
+  margin: 30px 0px 20px;
+  padding-bottom: 10px;
 }
 
 /* .faqs accordion headings: paragraph styles (size, line-height) plus the p-bold
