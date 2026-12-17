@@ -572,3 +572,9 @@
   margin-bottom: 10px;
   display: inline-block;
 }
+
+@media (min-width: 1024px) {
+  .component-icon-row .icon-row-item {
+    padding: 54px 40px;
+  }
+}
