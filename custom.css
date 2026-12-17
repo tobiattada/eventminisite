@@ -561,3 +561,9 @@
 .image-text.navy .row .col-6:has(.component-class-richtext) {
   background-color: var(--color-primary-dark);
 }
+
+.component-icon-row i,
+.component-icon-row .icon-row-item i {
+  width: auto;
+  height: auto;
+}
