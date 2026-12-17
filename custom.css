@@ -352,6 +352,11 @@
   }
 }
 
+.text-image .row .col-6:first-child .rich-text h4 {
+  margin: 0px;
+  color: var(--color-tint);
+}
+
 /* ---- Image side (second column) ---- */
 .text-image .row .col-6:last-child {
   flex: 0 0 auto;
