@@ -10357,14 +10357,13 @@ div.two-videos {
 @media (min-width: 1024px) {
   .sponsor-gallery .col-12 {
     gap: 50px 20px;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
   }
 }
 .sponsor-gallery .col-12 .component-image {
   transition: 0.3s;
 }
 .sponsor-gallery .col-12 .component-image .has-ratio-image {
-  border: 1px solid #c9c9c9;
   background: white;
   border-radius: 24px;
   overflow: hidden;
@@ -10372,7 +10371,6 @@ div.two-videos {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px;
 }
 .sponsor-gallery .col-12 .component-image:hover {
   transform: scale(1.03);
