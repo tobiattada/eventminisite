@@ -606,7 +606,7 @@
 
 /* ==========================================================================
    MODAL CARDS: flex row, centered (applies to every .modals .row)
-   3 or 4 cards per row; a partial row is centered. Space between columns only: 30px mobile, 100px desktop.
+   3 or 4 cards per row; a partial row is centered. Column gap: 30px mobile, 100px desktop. Row gap: 20px.
    !important so it also replaces the grid set by the .two-up / .four-up / etc. variants.
    ========================================================================== */
 .modals .row {
@@ -615,7 +615,7 @@
   justify-content: center !important;
   align-items: flex-start !important;
   column-gap: 30px !important;
-  row-gap: 0 !important;
+  row-gap: 20px !important;
 }
 
 /* phones and tablets: 2 across */
