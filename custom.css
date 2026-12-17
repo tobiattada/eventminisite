@@ -567,3 +567,8 @@
   width: auto !important;
   height: auto !important;
 }
+
+.component-icon-row .icon-row-item .text p b {
+  margin-bottom: 10px;
+  display: inline-block;
+}
