@@ -268,3 +268,125 @@
   content: none;
 }
 
+
+/* ==========================================================================
+   .image-text  (same look as .inspo-block, for the platform's rich text + image columns)
+   Markup: .image-text > section.row > section.col-6 (rich text) + section.col-6 (image)
+   ========================================================================== */
+.image-text .row {
+  display: flex;
+  flex-direction: column-reverse;   /* image above text on mobile */
+  margin: 30px 16px 30px 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row {
+    flex-direction: row;
+    margin: 50px 0;
+  }
+}
+
+.image-text .row .component-container {
+  margin: 0;
+}
+
+/* ---- Text side (first column) ---- */
+.image-text .row .col-6:first-child {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: none;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 90px 20px 20px;
+  background-color: var(--color-accent);
+  border-radius: 0 24px 24px 0;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:first-child {
+    flex: 1 1 0;
+    padding: 50px 18% 50px 60px;
+  }
+}
+
+.image-text .row .col-6:first-child .rich-text h1,
+.image-text .row .col-6:first-child .rich-text h2,
+.image-text .row .col-6:first-child .rich-text h3,
+.image-text .row .col-6:first-child .rich-text h4,
+.image-text .row .col-6:first-child .rich-text h5,
+.image-text .row .col-6:first-child .rich-text h6,
+.image-text .row .col-6:first-child .rich-text p {
+  text-align: left;
+  color: var(--color-bg-light);
+}
+
+.image-text .row .col-6:first-child .rich-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* h3 in this block looks like the h4 in .inspo-block */
+.image-text .row .col-6:first-child .rich-text h3 {
+  font-size: 22px;
+  line-height: 28px;
+  margin: 1.33em 0;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:first-child .rich-text h3 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+}
+
+/* ---- Image side (second column) ---- */
+.image-text .row .col-6:last-child {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: none;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  z-index: 2;
+  margin: 0 10px -90px;
+  padding: 35px 0 0;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:last-child {
+    flex: 1 1 0;
+    margin: 0 60px 0 -15%;
+    padding: 35px 0;
+  }
+}
+
+.image-text .row .col-6:last-child .component-container,
+.image-text .row .col-6:last-child .component-image,
+.image-text .row .col-6:last-child .has-ratio-image,
+.image-text .row .col-6:last-child .aspect-ratio {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.image-text .row .col-6:last-child img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:last-child img {
+    height: 100%;
+  }
+}
