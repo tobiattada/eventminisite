@@ -300,6 +300,8 @@
 /* ---- Text side (first column) ---- */
 .text-image .row .col-6:first-child {
   flex: 0 0 auto;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
   width: auto;
   max-width: none;
   box-sizing: border-box;
