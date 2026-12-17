@@ -400,3 +400,14 @@
 .text-image.navy .row .col-6:first-child {
   background-color: var(--color-primary-dark);
 }
+
+/* ---- Extra padding: <div class="text-image extra-padding"> doubles the text box's left padding ---- */
+.text-image.extra-padding .row .col-6:first-child {
+  padding-left: 40px;          /* 2 x 20px */
+}
+
+@media (min-width: 1024px) {
+  .text-image.extra-padding .row .col-6:first-child {
+    padding-left: 120px;       /* 2 x 60px */
+  }
+}
