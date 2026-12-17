@@ -564,6 +564,6 @@
 
 .component-icon-row i,
 .component-icon-row .icon-row-item i {
-  width: auto;
-  height: auto;
+  width: auto !important;
+  height: auto !important;
 }
