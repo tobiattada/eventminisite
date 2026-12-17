@@ -605,36 +605,42 @@
 }
 
 /* ==========================================================================
-   MODAL CARDS with .col-4  (same as the .col-3 cards, but a 3-up grid)
-   Use: <div class="modals three-up enabled"> ... <div class="col-4"> cards
+   MODAL CARDS: flex row (3 or 4 cards, centered)
+   Use: <div class="modals flex-row enabled"> with .col-3 cards (4 across) or .col-4 cards (3 across).
+   Fewer cards than a full row are centered. Gap: 30px mobile, 100px desktop.
+   (.three-up works as an alias.)
    ========================================================================== */
-.modals.three-up .row {
-  display: grid;
-  align-items: start;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 30px 10px;
+.modals:is(.flex-row, .three-up) .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
 }
 
-@media (min-width: 700px) {
-  .modals.three-up .row {
-    gap: 30px 20px;
-  }
-}
-
-@media (min-width: 768px) {
-  .modals.three-up .row {
-    gap: 20px 20px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+/* phones and tablets: 2 across */
+.modals:is(.flex-row, .three-up) .row > .col-3,
+.modals:is(.flex-row, .three-up) .row > .col-4 {
+  flex: 0 0 auto;
+  width: calc(50% - 15px);
+  min-width: 0;
 }
 
 @media (min-width: 1024px) {
-  .modals.three-up .row {
-    gap: 40px 40px;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .modals:is(.flex-row, .three-up) .row {
+    gap: 100px;
+  }
+
+  .modals:is(.flex-row, .three-up) .row > .col-3 {
+    width: calc((100% - 300px) / 4);   /* 4 across */
+  }
+
+  .modals:is(.flex-row, .three-up) .row > .col-4 {
+    width: calc((100% - 200px) / 3);   /* 3 across */
   }
 }
 
+/* Card styles for .col-4 (same as the .col-3 cards) */
 .modals .col-4 {
   width: 100%;
   transition: 0.3s;
