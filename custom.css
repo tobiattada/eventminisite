@@ -605,38 +605,42 @@
 }
 
 /* ==========================================================================
-   MODAL CARDS: flex row (3 or 4 cards, centered)
-   Use: <div class="modals flex-row enabled"> with .col-3 cards (4 across) or .col-4 cards (3 across).
-   Fewer cards than a full row are centered. Gap: 30px mobile, 100px desktop.
-   (.three-up works as an alias.)
+   MODAL CARDS: flex row, centered (applies to every .modals .row)
+   3 or 4 cards per row; a partial row is centered. Gap: 30px mobile, 100px desktop.
+   !important so it also replaces the grid set by the .two-up / .four-up / etc. variants.
    ========================================================================== */
-.modals:is(.flex-row, .three-up) .row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 30px;
+.modals .row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  gap: 30px !important;
 }
 
 /* phones and tablets: 2 across */
-.modals:is(.flex-row, .three-up) .row > .col-3,
-.modals:is(.flex-row, .three-up) .row > .col-4 {
+.modals .row > .col-3,
+.modals .row > .col-4,
+.modals .row > .col-6 {
   flex: 0 0 auto;
   width: calc(50% - 15px);
   min-width: 0;
 }
 
 @media (min-width: 1024px) {
-  .modals:is(.flex-row, .three-up) .row {
-    gap: 100px;
+  .modals .row {
+    gap: 100px !important;
   }
 
-  .modals:is(.flex-row, .three-up) .row > .col-3 {
+  .modals .row > .col-3 {
     width: calc((100% - 300px) / 4);   /* 4 across */
   }
 
-  .modals:is(.flex-row, .three-up) .row > .col-4 {
+  .modals .row > .col-4 {
     width: calc((100% - 200px) / 3);   /* 3 across */
+  }
+
+  .modals .row > .col-6 {
+    width: calc((100% - 100px) / 2);   /* 2 across */
   }
 }
 
