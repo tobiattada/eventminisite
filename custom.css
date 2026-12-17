@@ -418,3 +418,146 @@
     padding-left: 120px;       /* 2 x 60px */
   }
 }
+
+/* ==========================================================================
+   .image-text  (reverse of .text-image: image on the left on desktop, text on the right;
+   same look as .inspo-block.reverse). Works whichever column comes first in the HTML.
+   ========================================================================== */
+.image-text {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.image-text .row {
+  display: flex;
+  flex-direction: column;          /* text on top, image below on mobile */
+  margin: 30px 0 30px 16px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row {
+    flex-direction: row;
+    margin: 50px 0;
+  }
+}
+
+.image-text .row .component-container {
+  margin: 0;
+}
+
+/* ---- Text side (the column with the rich text) ---- */
+.image-text .row .col-6:has(.component-class-richtext) {
+  order: 1;
+  flex: 0 0 auto;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  width: auto;
+  max-width: none;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 20px 90px;
+  background-color: var(--color-accent);
+  border-radius: 24px 0 0 24px;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:has(.component-class-richtext) {
+    order: 2;
+    flex: 1 1 0;
+    padding: 50px 60px 50px 18%;
+  }
+}
+
+.image-text .row .col-6:has(.component-class-richtext) .rich-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h1,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h2,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h3,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h4,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h5,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h6,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text p {
+  text-align: left;
+  color: var(--color-bg-light);
+}
+
+/* h3 looks like the h4 in .inspo-block */
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h3 {
+  font-size: 22px;
+  line-height: 28px;
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:has(.component-class-richtext) .rich-text h3 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+}
+
+.image-text .row .col-6:has(.component-class-richtext) .rich-text h4 {
+  margin: 0px;
+  color: var(--color-tint);
+}
+
+/* ---- Image side (the column with the image) ---- */
+.image-text .row .col-6:has(.component-class-image) {
+  order: 2;
+  flex: 0 0 auto;
+  width: auto;
+  max-width: none;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  z-index: 2;
+  margin: -90px 10px 0;
+  padding: 35px 0 0;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:has(.component-class-image) {
+    order: 1;
+    flex: 1 1 0;
+    margin: 0 -15% 0 60px;
+    padding: 35px 0;
+  }
+}
+
+.image-text .row .col-6:has(.component-class-image) .component-container,
+.image-text .row .col-6:has(.component-class-image) .component-image,
+.image-text .row .col-6:has(.component-class-image) .has-ratio-image,
+.image-text .row .col-6:has(.component-class-image) .aspect-ratio {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.image-text .row .col-6:has(.component-class-image) img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+@media (min-width: 1024px) {
+  .image-text .row .col-6:has(.component-class-image) img {
+    height: 100%;
+  }
+}
+
+/* ---- Navy variant: <div class="image-text navy"> ---- */
+.image-text.navy .row .col-6:has(.component-class-richtext) {
+  background-color: var(--color-primary-dark);
+}
