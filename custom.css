@@ -598,3 +598,7 @@
   background-size: cover;
   background-position: center;
 }
+
+.component-gallery .flexslider {
+  margin: 0 !important;
+}
