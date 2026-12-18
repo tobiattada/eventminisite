@@ -621,6 +621,14 @@
   row-gap: 20px !important;
 }
 
+/* The platform's clearfix pseudo-elements (.row::before / ::after) become empty flex items
+   and add an extra gap, so remove them. */
+.modals .row::before,
+.modals .row::after {
+  content: none !important;
+  display: none !important;
+}
+
 /* phones and tablets: 2 across */
 .modals .row > .col-3,
 .modals .row > .col-4,
