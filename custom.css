@@ -1027,3 +1027,10 @@
   width: 100%;
   margin: 0;                         /* a bottom margin would lift the bar off the edge */
 }
+
+.sponsor-gallery .col-12 .component-image .caption,
+.sponsor-gallery .col-12 .component-image .caption * {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+}
