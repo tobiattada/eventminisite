@@ -754,3 +754,45 @@
   margin-right: 20px;
   margin-top: 20px;
 }
+
+/* ==========================================================================
+   ICON ROW inside .bg-light-blue: light-gray cards, h4 styled as h5, left-aligned text
+   ========================================================================== */
+.bg-light-blue .component-icon-row .icon-row-item {
+  background: #ECECEC;   /* same as .bg-light-gray */
+}
+
+.bg-light-blue .component-icon-row .icon-row-item .text {
+  align-items: flex-start;
+}
+
+.bg-light-blue .component-icon-row .icon-row-item .text,
+.bg-light-blue .component-icon-row .icon-row-item .text * {
+  text-align: left;
+}
+
+/* text colors flipped to dark, since the cards are light now */
+.bg-light-blue .component-icon-row .icon-row-item .text i {
+  color: var(--color-primary-dark);
+}
+
+.bg-light-blue .component-icon-row .icon-row-item .text p {
+  color: var(--color-text);
+}
+
+/* h4 gets the h5 look */
+.bg-light-blue .component-icon-row .icon-row-item .text h4 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0%;
+  color: var(--color-primary-dark);
+}
+
+@media (min-width: 1024px) {
+  .bg-light-blue .component-icon-row .icon-row-item .text h4 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
