@@ -1006,3 +1006,7 @@
     color: var(--color-bg-light);
   }
 }
+
+.home-hero h4 {
+  color: var(--color-tint);   /* light blue */
+}
