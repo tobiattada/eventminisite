@@ -688,13 +688,22 @@
   display: none !important;
 }
 
-/* phones and tablets: 2 across */
+/* phones: 1 column (stacked) */
 .modals .row > .col-3,
 .modals .row > .col-4,
 .modals .row > .col-6 {
   flex: 0 0 auto;
-  width: calc(50% - 15px);
+  width: 100%;
   min-width: 0;
+}
+
+/* tablets: 2 across */
+@media (min-width: 768px) {
+  .modals .row > .col-3,
+  .modals .row > .col-4,
+  .modals .row > .col-6 {
+    width: calc(50% - 15px);
+  }
 }
 
 @media (min-width: 1024px) {
