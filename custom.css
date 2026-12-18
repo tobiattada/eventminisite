@@ -631,20 +631,38 @@
 }
 
 @media (min-width: 1024px) {
-  .modals .row {
-    column-gap: 100px !important;
-  }
-
   .modals .row > .col-3 {
-    width: calc((100% - 300px) / 4);   /* 4 across */
+    width: calc((100% - 90px) / 4);    /* 4 across, 30px gaps */
   }
 
   .modals .row > .col-4 {
-    width: calc((100% - 200px) / 3);   /* 3 across */
+    width: calc((100% - 200px) / 3);   /* 3 across, 100px gaps */
   }
 
   .modals .row > .col-6 {
-    width: calc((100% - 100px) / 2);   /* 2 across */
+    width: calc((100% - 100px) / 2);   /* 2 across, 100px gap */
+  }
+}
+
+/* Spacing depends on which columns the row holds (no HTML changes needed):
+   - rows of .col-3  -> 30px gap all the way around
+   - rows of .col-4 / .col-6 -> 100px gap all the way around on desktop (30px on mobile),
+     cards capped at 245px wide */
+.modals .row:has(> .col-3) {
+  column-gap: 30px !important;
+  row-gap: 30px !important;
+}
+
+.modals .row > .col-4,
+.modals .row > .col-6 {
+  max-width: 245px;
+}
+
+@media (min-width: 1024px) {
+  .modals .row:has(> .col-4),
+  .modals .row:has(> .col-6) {
+    column-gap: 100px !important;
+    row-gap: 100px !important;
   }
 }
 
