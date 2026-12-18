@@ -991,3 +991,18 @@
 .component-icon-row .flex-container {
   padding: 0px;
 }
+
+/* ==========================================================================
+   DONOR QUOTE: the background color lives on .donor-quote .row at every screen size
+   (the original only set it from 768px up, so it vanished on phones).
+   A bg- class on the row still wins. Text is light on the blue, also on phones.
+   ========================================================================== */
+.donor-quote .row:not([class*="bg-"]) {
+  background-color: var(--color-primary);
+}
+
+@media (max-width: 767px) {
+  .donor-quote .row .rich-text * {
+    color: var(--color-bg-light);
+  }
+}
