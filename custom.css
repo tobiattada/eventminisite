@@ -717,3 +717,8 @@
   transition: 0.3s;
   transform: scale(1.02);
 }
+
+.event-details .panel .hr-group h6.accrd,
+.event-details .panel blockquote {
+  margin-top: 15px !important;
+}
