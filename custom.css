@@ -647,8 +647,15 @@
    ========================================================================== */
 .component-gallery .flexslider .slides li {
   display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));   /* phones: 2-up (a slide of 4 = 2 rows of 2), 10px gap */
+  gap: 10px;
+}
+
+@media (min-width: 768px) {
+  .component-gallery .flexslider .slides li {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+  }
 }
 
 .component-gallery .flexslider .slides li a.cboxElement {
