@@ -1007,6 +1007,8 @@
   }
 }
 
-.home-hero h4 {
-  color: var(--color-tint);   /* light blue */
+.home-hero h4,
+.home-hero .rich-text h4,
+.page.page-main .home-hero h4 {
+  color: var(--color-tint);   /* light blue; the extra selectors beat the global .page.page-main h4 rule */
 }
