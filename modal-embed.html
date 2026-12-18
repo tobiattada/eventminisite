@@ -1,0 +1,76 @@
+<!-- The Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close">×</span>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById("modal");
+  const modalBody = document.getElementById("modal-body");
+  const modalContent = modal.querySelector(".modal-content");
+  const closeBtn = modal.querySelector(".close");
+
+  // Which elements open the modal (anything inside .enabled)
+  const TRIGGERS = ".enabled .col-1, .enabled .col-3, .enabled .col-4, .enabled .col-6, .enabled .col-12";
+
+  // ---- SCROLL LOCK ----
+  let lockedScrollY = 0;
+
+  function lockScroll() {
+    if (document.body.classList.contains("modal-open")) return;
+    lockedScrollY = window.scrollY;
+    const scrollbar = window.innerWidth - document.documentElement.clientWidth;
+    document.body.classList.add("modal-open");
+    document.body.style.position = "fixed";
+    document.body.style.top = `-${lockedScrollY}px`;
+    document.body.style.left = "0";
+    document.body.style.right = "0";
+    document.body.style.overflow = "hidden";
+    if (scrollbar > 0) document.body.style.paddingRight = `${scrollbar}px`; // stops the page jumping sideways
+  }
+
+  function unlockScroll() {
+    if (!document.body.classList.contains("modal-open")) return;
+    document.body.classList.remove("modal-open");
+    ["position", "top", "left", "right", "overflow", "paddingRight"].forEach(p => {
+      document.body.style[p] = "";
+    });
+    window.scrollTo({ top: lockedScrollY, behavior: "instant" }); // back to where the visitor was
+  }
+
+  // ---- OPEN / CLOSE ----
+  function openModal(trigger) {
+    modalBody.innerHTML = trigger.innerHTML;
+    modal.style.display = "flex";
+    lockScroll();
+    modalContent.style.overscrollBehavior = "contain"; // scrolling the popup never scrolls the page
+    modalContent.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function closeModal() {
+    modal.style.display = "none";
+    unlockScroll();
+  }
+
+  // OPEN MODAL – .col-1, .col-3, .col-4, .col-6, .col-12 (one listener for all of them)
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest(TRIGGERS);
+    if (!trigger || modal.contains(trigger)) return;
+    openModal(trigger);
+  });
+
+  // CLOSE MODAL (button)
+  closeBtn.addEventListener("click", closeModal);
+
+  // CLOSE MODAL (click outside)
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  // CLOSE MODAL (ESC key)
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.style.display === "flex") closeModal();
+  });
+</script>
