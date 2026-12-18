@@ -1035,3 +1035,10 @@
   font-weight: 500;
   font-size: 15px;
 }
+
+/* .white-card headings: primary blue (the extra selectors also beat the .bg-*.white-card variants) */
+.white-card h5,
+.white-card .row .rich-text h5,
+.page.page-main .white-card h5 {
+  color: var(--color-primary);
+}
