@@ -748,3 +748,9 @@
 .event-details .panel blockquote {
   margin-top: 15px !important;
 }
+
+.callout .component-class-button {
+  float: left;
+  margin-right: 20px;
+  margin-top: 20px;
+}
