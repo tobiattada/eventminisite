@@ -817,3 +817,7 @@
   padding-bottom: 0 !important;
   margin-top: 0 !important;
 }
+
+.component-icon-row .flex-container {
+  padding: 0px;
+}
