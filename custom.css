@@ -810,3 +810,10 @@
     line-height: 32px;
   }
 }
+
+.white-card .row .component-icon-row,
+.bg-navy-blue .white-card .row .component-icon-row {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  margin-top: 0 !important;
+}
