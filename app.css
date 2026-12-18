@@ -96,9 +96,15 @@ html {
   padding: 0px;
 }
 
-/* The original IETA site hid the platform's own header/navigation here
-   (header.page-header, .header-wrap, .navs, div.navs nav) because it used an embedded nav.
-   Those rules are removed so this site's built-in navigation shows. */
+header.page-header {
+  display: none;
+  max-width: none;
+  width: 100%;
+}
+
+.header-wrap, .navs, div.navs nav {
+  display: none;
+}
 
 .page-wrapper {
   margin-top: 0px !important;
