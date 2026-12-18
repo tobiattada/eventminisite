@@ -5,6 +5,9 @@
  *   1. The first accordion opens automatically on load.
  *   2. Opening one header closes the others (only one open at a time).
  *   3. The open header can't be clicked closed, so one panel is always open.
+ *   4. The sticky tab headings sit just below any fixed/sticky site header or
+ *      page nav at the top of the screen, so they never cover it (see
+ *      keepTabsBelowHeader below; sets --tabs-sticky-top for custom.css).
  *
  * It does not change the HTML or the open/close animation. To open or close a
  * header it clicks it, so the platform's own code does the work
@@ -73,6 +76,41 @@
   function run() {
     Array.prototype.forEach.call(document.querySelectorAll(CONTAINER), openFirst);
   }
+
+  // Keep the sticky tabs below whatever fixed/sticky header is at the top of the
+  // screen (site navbar, in-page nav, ...). Looks at what is painted along the top
+  // edge, ignores the tabs themselves, and uses the lowest edge of a
+  // fixed/sticky element it finds. Re-checked on scroll and resize.
+  var ticking = false;
+  function headerBottom() {
+    var x = Math.round(window.innerWidth / 2), best = 0;
+    var stack = document.elementsFromPoint ? document.elementsFromPoint(x, 2) : [];
+    for (var i = 0; i < stack.length; i++) {
+      var el = stack[i];
+      if (el.closest(CONTAINER + ' ' + HEADING)) continue;      // not the tabs
+      for (var n = el; n && n !== document.documentElement; n = n.parentElement) {
+        var pos = window.getComputedStyle(n).position;
+        if (pos === 'fixed' || pos === 'sticky') {
+          if (n.closest(CONTAINER)) break;                      // anything inside the accordion
+          var r = n.getBoundingClientRect();
+          if (r.top <= 2 && r.bottom > best) best = r.bottom;
+          break;
+        }
+      }
+    }
+    return Math.round(best);
+  }
+  function keepTabsBelowHeader() {
+    ticking = false;
+    var cs = document.documentElement.style;
+    cs.setProperty('--tabs-sticky-top', headerBottom() + 'px');
+  }
+  function schedule() {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(keepTabsBelowHeader); }
+  }
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  keepTabsBelowHeader();
 
   // Wait for the full page, so hr-groups.js and the platform's script are ready.
   if (document.readyState === 'complete') run();
