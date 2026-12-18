@@ -1012,3 +1012,18 @@
 .page.page-main .home-hero h4 {
   color: var(--color-tint);   /* light blue; the extra selectors beat the global .page.page-main h4 rule */
 }
+
+/* Sponsor gallery captions: a bright-blue bar across the bottom of the logo tile */
+.sponsor-gallery .col-12 .component-image {
+  position: relative;            /* so the caption can sit at the bottom of the tile */
+}
+
+.sponsor-gallery .col-12 .component-image .caption {
+  background: var(--color-accent);   /* bright blue */
+  text-align: center;
+  border-radius: 0px 0px 24px 24px;
+  position: absolute;
+  bottom: 0px;
+  width: 100%;
+  margin: 0;                         /* a bottom margin would lift the bar off the edge */
+}
