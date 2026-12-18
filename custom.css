@@ -873,6 +873,11 @@
   transform: scale(1.02);
 }
 
+/* The first child (the image) is never wider than 245px */
+.modals .col-12 > :first-child {
+  max-width: 245px;
+}
+
 /* One card per row: full width. Phones/tablets: stacked. Desktop: image and text side by side. */
 .modals .row > .col-12 {
   flex: 0 0 100%;
@@ -891,6 +896,10 @@
   .modals .row > .col-12 > div {
     flex: 1;
     min-width: 0;
+  }
+
+  .modals .row > .col-12 > :first-child {
+    flex: 0 1 245px;          /* image keeps its size; the text takes the rest */
   }
 
   .modals .col-12 .component-image {
