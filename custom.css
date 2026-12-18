@@ -460,6 +460,11 @@
   background-color: var(--color-primary-dark);
 }
 
+/* ---- Primary blue variant: <div class="text-image primary"> ---- */
+.text-image.primary .row .col-6:first-child {
+  background-color: var(--color-primary);
+}
+
 /* ---- Extra padding: <div class="text-image extra-padding"> doubles the text box's left padding ---- */
 .text-image.extra-padding .row .col-6:first-child {
   padding-left: 40px;          /* 2 x 20px */
@@ -612,6 +617,11 @@
 /* ---- Navy variant: <div class="image-text navy"> ---- */
 .image-text.navy .row .col-6:has(.component-class-richtext) {
   background-color: var(--color-primary-dark);
+}
+
+/* ---- Primary blue variant: <div class="image-text primary"> ---- */
+.image-text.primary .row .col-6:has(.component-class-richtext) {
+  background-color: var(--color-primary);
 }
 
 .component-icon-row i,
