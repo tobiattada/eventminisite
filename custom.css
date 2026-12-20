@@ -43,7 +43,7 @@
 .event-details .component-accordion .accordion-heading {
   order: 1;
   position: sticky;                          /* stays at the top of the page while you scroll */
-  top: var(--tabs-sticky-top, 0px);          /* raise this if a fixed site header covers the tabs */
+  top: calc(var(--tabs-sticky-top, 0px) + var(--tabs-offset, 5px));   /* 5px below the top (or below a fixed site header) */
   z-index: 5;
   flex: 0 0 auto;
   width: auto !important;
@@ -73,7 +73,7 @@
 
 /* A full-width bar behind the stuck tabs. It is fixed to the screen, so it spans the whole width
    (edge to edge) and sits at the same top offset as the tabs. Its height is the tab height
-   (--tabs-bar-h, measured by accordion-single.js) plus 10px below. */
+   (--tabs-bar-h, measured by accordion-single.js) plus 10px: 5px above and 5px below the tabs. */
 .event-details .component-accordion.is-stuck::before {
   content: "";
   position: fixed;
