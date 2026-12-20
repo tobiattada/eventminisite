@@ -946,6 +946,10 @@
   margin-top: 15px;
 }
 
+.event-details .panel .hr-group > :first-child {
+  margin-top: 0;               /* the first item in each group sits flush with the group's padding */
+}
+
 .event-details .panel .hr-group blockquote {
   margin-top: 0 !important;
   transition: max-height 0.3s ease, margin-top 0.3s ease;
