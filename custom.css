@@ -1044,17 +1044,18 @@
 }
 
 /* ==========================================================================
-   DONOR QUOTE = DONOR QUOTE REVERSE on phones.
-   Under 768px the regular donor quote uses the reverse layout
-   (quote text first, image after, padded quote text). Desktop is unchanged.
+   DONOR QUOTE on phones.
+   Under 768px the regular donor quote gets the padded quote text
+   (image on top via order, quote text padded 30px 20px). Desktop is unchanged.
+   (.donor-quote.reverse keeps its own rules from app.css: its selectors are more specific.)
    ========================================================================== */
 @media (max-width: 767px) {
   .donor-quote .row .col-12 div:first-child {
-    order: 1;
+    order: 2;
   }
 
   .donor-quote .row .col-12 div:last-child {
-    order: 2;
+    order: 1;
   }
 
   .donor-quote .row .col-12 .rich-text {
