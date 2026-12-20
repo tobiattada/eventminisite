@@ -1157,3 +1157,45 @@
     margin-bottom: 40px;
   }
 }
+
+/* ==========================================================================
+   TEXT-IMAGE / IMAGE-TEXT text box: paragraphs have no left/right margin, and list items
+   (ul and ol) look like the paragraphs (same font, size and light color).
+   ========================================================================== */
+.text-image .row .col-6:first-child .rich-text p,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text p {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.text-image .row .col-6:first-child .rich-text ul li,
+.text-image .row .col-6:first-child .rich-text ol li,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text ul li,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text ol li {
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: var(--color-bg-light);
+}
+
+@media (min-width: 1024px) {
+  .text-image .row .col-6:first-child .rich-text ul li,
+  .text-image .row .col-6:first-child .rich-text ol li,
+  .image-text .row .col-6:has(.component-class-richtext) .rich-text ul li,
+  .image-text .row .col-6:has(.component-class-richtext) .rich-text ol li {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+
+.text-image .row .col-6:first-child .rich-text li strong,
+.text-image .row .col-6:first-child .rich-text li em,
+.text-image .row .col-6:first-child .rich-text li b,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text li strong,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text li em,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text li b {
+  font-weight: 600;
+  color: var(--color-bg-light);
+}
