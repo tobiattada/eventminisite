@@ -1135,3 +1135,25 @@
 .modals .col-3 {
   margin-bottom: 40px;
 }
+
+/* Two icon rows back to back: the space between them equals the gap inside a row
+   (10px phones, 20px tablets, 40px desktop). The second row's own 30px top margin is removed. */
+.component-class-iconrow:has(+ .component-class-iconrow) {
+  margin-bottom: 10px;
+}
+
+.component-class-iconrow + .component-class-iconrow .component-icon-row {
+  margin-top: 0;
+}
+
+@media (min-width: 768px) {
+  .component-class-iconrow:has(+ .component-class-iconrow) {
+    margin-bottom: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .component-class-iconrow:has(+ .component-class-iconrow) {
+    margin-bottom: 40px;
+  }
+}
