@@ -112,6 +112,13 @@
       var cr = container.getBoundingClientRect();
       var pinned = hr.top <= top + 1 && cr.top < top - 1 && cr.bottom > top + hr.height;
       container.classList.toggle('is-stuck', pinned);
+      if (pinned) {                                                   // bar height = tallest tab
+        var tallest = 0;
+        Array.prototype.forEach.call(container.querySelectorAll(HEADING), function (x) {
+          if (x.offsetHeight > tallest) tallest = x.offsetHeight;
+        });
+        document.documentElement.style.setProperty('--tabs-bar-h', tallest + 'px');
+      }
     });
   }
 

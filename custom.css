@@ -71,8 +71,19 @@
   background: var(--tabs-bg, #ffffff) !important;
 }
 
-.event-details .component-accordion.is-stuck .accordion-heading {
-  box-shadow: 0 0 0 5px var(--tabs-bg, #ffffff);
+/* A full-width bar behind the stuck tabs. It is fixed to the screen, so it spans the whole width
+   (edge to edge) and sits at the same top offset as the tabs. Its height is the tab height
+   (--tabs-bar-h, measured by accordion-single.js) plus 10px below. */
+.event-details .component-accordion.is-stuck::before {
+  content: "";
+  position: fixed;
+  top: var(--tabs-sticky-top, 0px);
+  left: 0;
+  right: 0;
+  height: calc(var(--tabs-bar-h, 57px) + 10px);
+  background: var(--tabs-bg, #ffffff);
+  z-index: 4;                 /* behind the tabs (z-index 5), above the page content */
+  pointer-events: none;
 }
 
 /* No plus/minus icon */
