@@ -5,6 +5,8 @@
  *   1. The first accordion opens automatically on load.
  *   2. Opening one header closes the others (only one open at a time).
  *   3. The open header can't be clicked closed, so one panel is always open.
+ *   5. While the tabs are pinned to the top, the accordion gets the class .is-stuck
+ *      (custom.css uses it to give the tabs a background).
  *   4. The sticky tab headings sit just below any fixed/sticky site header or
  *      page nav at the top of the screen, so they never cover it (see
  *      keepTabsBelowHeader below; sets --tabs-sticky-top for custom.css).
@@ -100,10 +102,24 @@
     }
     return Math.round(best);
   }
+  // Adds .is-stuck to an accordion while its tabs are pinned to the top (CSS gives them a background then).
+  function updateStuck() {
+    Array.prototype.forEach.call(document.querySelectorAll(CONTAINER), function (container) {
+      var h = container.querySelector(HEADING);
+      if (!h) return;
+      var top = parseFloat(window.getComputedStyle(h).top) || 0;      // where the tabs stop
+      var hr = h.getBoundingClientRect();
+      var cr = container.getBoundingClientRect();
+      var pinned = hr.top <= top + 1 && cr.top < top - 1 && cr.bottom > top + hr.height;
+      container.classList.toggle('is-stuck', pinned);
+    });
+  }
+
   function keepTabsBelowHeader() {
     ticking = false;
     var cs = document.documentElement.style;
     cs.setProperty('--tabs-sticky-top', headerBottom() + 'px');
+    updateStuck();
   }
   function schedule() {
     if (!ticking) { ticking = true; window.requestAnimationFrame(keepTabsBelowHeader); }

@@ -52,7 +52,7 @@
   box-sizing: border-box;
   border: 3px solid var(--color-primary) !important;
   border-radius: 30px !important;
-  background: var(--tabs-bg, #fff) !important;   /* solid, so content never shows through when stuck */
+  background: transparent !important;
   color: var(--color-primary) !important;
   font-family: "Outfit", sans-serif;
   font-weight: 600 !important;
@@ -62,6 +62,17 @@
   white-space: nowrap;
   cursor: pointer;
   transition: all 0.2s ease;
+}
+
+/* While the tabs are stuck to the top (accordion-single.js adds .is-stuck), give them a solid
+   background so the content scrolling underneath doesn't show through. Change the color with
+   --tabs-bg (default white). The box-shadow fills the small gaps between the pills. */
+.event-details .component-accordion.is-stuck .accordion-heading:not(.active):not(:hover) {
+  background: var(--tabs-bg, #ffffff) !important;
+}
+
+.event-details .component-accordion.is-stuck .accordion-heading {
+  box-shadow: 0 0 0 5px var(--tabs-bg, #ffffff);
 }
 
 /* No plus/minus icon */
