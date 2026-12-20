@@ -1199,3 +1199,62 @@
   font-weight: 600;
   color: var(--color-bg-light);
 }
+
+/* ==========================================================================
+   LARGE LISTS: <ul class="large"> and <ol class="large"> use the p.large styles
+   ========================================================================== */
+.rich-text ul.large li,
+.rich-text ol.large li,
+.page.page-main ul.large li,
+.page.page-main ol.large li {
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0;
+  color: var(--color-text);
+}
+
+.rich-text ul.large li strong,
+.rich-text ul.large li em,
+.rich-text ul.large li b,
+.rich-text ol.large li strong,
+.rich-text ol.large li em,
+.rich-text ol.large li b,
+.page.page-main ul.large li strong,
+.page.page-main ul.large li em,
+.page.page-main ul.large li b,
+.page.page-main ol.large li strong,
+.page.page-main ol.large li em,
+.page.page-main ol.large li b {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+@media (min-width: 1024px) {
+  .rich-text ul.large li,
+  .rich-text ol.large li,
+  .page.page-main ul.large li,
+  .page.page-main ol.large li {
+    font-size: 24px;
+  }
+}
+
+/* Same inside the text-image / image-text text box (keeps the light text color there) */
+.text-image .row .col-6:first-child .rich-text ul.large li,
+.text-image .row .col-6:first-child .rich-text ol.large li,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text ul.large li,
+.image-text .row .col-6:has(.component-class-richtext) .rich-text ol.large li {
+  font-size: 18px;
+  line-height: 150%;
+}
+
+@media (min-width: 1024px) {
+  .text-image .row .col-6:first-child .rich-text ul.large li,
+  .text-image .row .col-6:first-child .rich-text ol.large li,
+  .image-text .row .col-6:has(.component-class-richtext) .rich-text ul.large li,
+  .image-text .row .col-6:has(.component-class-richtext) .rich-text ol.large li {
+    font-size: 24px;
+    line-height: 150%;
+  }
+}
