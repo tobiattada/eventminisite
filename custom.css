@@ -1042,22 +1042,3 @@
 .page.page-main .white-card h5 {
   color: var(--color-primary);
 }
-
-/* ==========================================================================
-   DONOR QUOTE REVERSE = DONOR QUOTE on phones.
-   The reverse variant only differs from 768px up; under that, it follows the base layout
-   (image on top, quote below, no extra padding on the quote text).
-   ========================================================================== */
-@media (max-width: 767px) {
-  .donor-quote.reverse .row .col-12 div:first-child {
-    order: 2;
-  }
-
-  .donor-quote.reverse .row .col-12 div:last-child {
-    order: 0;
-  }
-
-  .donor-quote.reverse .row .col-12 .rich-text {
-    padding: 0;
-  }
-}
