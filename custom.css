@@ -1063,3 +1063,25 @@
     padding: 30px 20px;
   }
 }
+
+/* ==========================================================================
+   DONOR QUOTE REVERSE: quote-text padding is the same as the regular .donor-quote at every size
+   (the reverse variant used the mirrored left/right padding from 1024px up).
+   ========================================================================== */
+@media (min-width: 1024px) {
+  .donor-quote.reverse .row .col-12 .rich-text {
+    padding: 50px 30px 50px 60px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .donor-quote.reverse .row .col-12 .rich-text {
+    padding: 60px 30px 60px 80px;
+  }
+}
+
+@media (min-width: 1500px) {
+  .donor-quote.reverse .row .col-12 .rich-text {
+    padding: 60px 30px 60px 15%;   /* 15% of the narrower (2fr) column = 10% of the regular 3fr column */
+  }
+}
