@@ -1258,3 +1258,65 @@
     line-height: 150%;
   }
 }
+
+/* ==========================================================================
+   RESOURCES: icon row cards (.resources .component-icon-row)
+   white cards with a light-gray border, left-aligned text, h4 looks like an h5 in primary blue,
+   p looks like a standard paragraph
+   ========================================================================== */
+.resources .component-icon-row .flex-container .icon-row-item {
+  background: #ffffff;
+  border: 1px solid #C9C9C9;
+}
+
+.resources .component-icon-row .icon-row-item .text {
+  align-items: flex-start;
+}
+
+.resources .component-icon-row .icon-row-item .text,
+.resources .component-icon-row .icon-row-item .text * {
+  text-align: left;
+}
+
+.resources .component-icon-row .icon-row-item .text i {
+  color: var(--color-primary-dark);      /* icon-font icons; the card is light now */
+}
+
+/* h4 = h5 look, primary blue */
+.resources .component-icon-row .icon-row-item .text h4 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0%;
+  color: var(--color-primary);
+}
+
+/* p = standard paragraph */
+.resources .component-icon-row .icon-row-item .text p {
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: var(--color-text);
+}
+
+.resources .component-icon-row .icon-row-item .text p strong,
+.resources .component-icon-row .icon-row-item .text p em,
+.resources .component-icon-row .icon-row-item .text p b {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+@media (min-width: 1024px) {
+  .resources .component-icon-row .icon-row-item .text h4 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .resources .component-icon-row .icon-row-item .text p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
