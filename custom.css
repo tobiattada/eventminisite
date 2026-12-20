@@ -939,9 +939,8 @@
 }
 
 
-/* Inside .hr-group every text element has a 15px top margin. The blockquote (the .accrd
-   toggle content) only gets it while it is open (accrd.js adds .is-open), so a closed one
-   takes up no space. */
+/* Inside .hr-group every text element has a 15px top margin. The blockquote itself (the .accrd
+   toggle content) has no margin; the text inside it keeps its own 15px. */
 .event-details .panel .hr-group :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
   margin-top: 15px;
 }
@@ -950,14 +949,6 @@
   margin-top: 0;               /* the first item in each group sits flush with the group's padding */
 }
 
-.event-details .panel .hr-group blockquote {
-  margin-top: 0 !important;
-  transition: max-height 0.3s ease, margin-top 0.3s ease;
-}
-
-.event-details .panel .hr-group blockquote.is-open {
-  margin-top: 15px !important;
-}
 
 .callout .component-class-button {
   float: left;
