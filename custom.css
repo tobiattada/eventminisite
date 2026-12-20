@@ -43,7 +43,9 @@
 .event-details .component-accordion .accordion-heading {
   order: 1;
   position: sticky;                          /* stays at the top of the page while you scroll */
-  top: calc(var(--tabs-sticky-top, 0px) + var(--tabs-offset, 5px));   /* 5px below the top (or below a fixed site header) */
+  /* 5px below the top (or below a fixed site header). When the tabs wrap onto several lines,
+     accordion-single.js sets --tab-row (0, 1, 2 ...) so each line sticks below the one above. */
+  top: calc(var(--tabs-sticky-top, 0px) + var(--tabs-offset, 5px) + var(--tab-row, 0) * var(--tab-stride, 0px));
   z-index: 5;
   flex: 0 0 auto;
   width: auto !important;
@@ -84,6 +86,13 @@
   background: var(--tabs-bg, #ffffff);
   z-index: 4;                 /* behind the tabs (z-index 5), above the page content */
   pointer-events: none;
+}
+
+/* Phones: a smaller gap under the tabs */
+@media (max-width: 767px) {
+  .event-details .component-accordion .accordion-heading {
+    margin: 0 0 20px !important;
+  }
 }
 
 /* No plus/minus icon */

@@ -102,22 +102,44 @@
     }
     return Math.round(best);
   }
-  // Adds .is-stuck to an accordion while its tabs are pinned to the top (CSS gives them a background then).
+  // When the tabs wrap onto more than one line, each line gets its own sticky offset so the lines
+  // stack neatly under each other instead of piling up in one spot. Row numbers come from the
+  // tabs' left edges (a new line starts when a tab's left edge is not further right than the
+  // previous one's). The sticky offset itself is in custom.css: top = base + --tab-row * --tab-stride.
+  function layoutRows(container, list) {
+    var row = 0, prevLeft = -1, tallest = 0, stride = 0;
+    list.forEach(function (x, i) {
+      var left = x.offsetLeft;
+      if (i > 0 && left <= prevLeft) row++;
+      prevLeft = left;
+      if (x.dataset.tabRow !== String(row)) {
+        x.dataset.tabRow = String(row);
+        x.style.setProperty('--tab-row', row);
+      }
+      if (x.offsetHeight > tallest) tallest = x.offsetHeight;
+    });
+    var mb = parseFloat(window.getComputedStyle(list[0]).marginBottom) || 0;
+    stride = tallest + mb;                                          // one line of tabs, margin included
+    container.style.setProperty('--tab-stride', stride + 'px');
+    return { rows: row + 1, tallest: tallest, stride: stride };
+  }
+
+  // Adds .is-stuck to an accordion while its tabs are pinned to the top (CSS gives them a bar behind
+  // them then). --tabs-bar-h is the height of all the stuck lines of tabs together.
   function updateStuck() {
     Array.prototype.forEach.call(document.querySelectorAll(CONTAINER), function (container) {
-      var h = container.querySelector(HEADING);
-      if (!h) return;
-      var top = parseFloat(window.getComputedStyle(h).top) || 0;      // where the tabs stop
+      var list = headingsOf(container);
+      if (!list.length) return;
+      var h = list[0];
+      var info = layoutRows(container, list);
+      var top = parseFloat(window.getComputedStyle(h).top) || 0;      // where the first line stops
       var hr = h.getBoundingClientRect();
       var cr = container.getBoundingClientRect();
       var pinned = hr.top <= top + 1 && cr.top < top - 1 && cr.bottom > top + hr.height;
       container.classList.toggle('is-stuck', pinned);
-      if (pinned) {                                                   // bar height = tallest tab
-        var tallest = 0;
-        Array.prototype.forEach.call(container.querySelectorAll(HEADING), function (x) {
-          if (x.offsetHeight > tallest) tallest = x.offsetHeight;
-        });
-        document.documentElement.style.setProperty('--tabs-bar-h', tallest + 'px');
+      if (pinned) {
+        var total = (info.rows - 1) * info.stride + info.tallest;
+        document.documentElement.style.setProperty('--tabs-bar-h', total + 'px');
       }
     });
   }
