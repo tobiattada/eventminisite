@@ -977,10 +977,10 @@
 }
 
 /* ==========================================================================
-   ICON ROW inside .bg-light-blue: light-gray cards, h4 styled as h5, left-aligned text
+   ICON ROW inside .bg-light-blue: #F2F2F2 cards, h4 styled as h5, left-aligned text
    ========================================================================== */
 .bg-light-blue .component-icon-row .icon-row-item {
-  background: #ECECEC;   /* same as .bg-light-gray */
+  background: #F2F2F2;   /* same as --color-bg-light */
 }
 
 .bg-light-blue .component-icon-row .icon-row-item .text {
