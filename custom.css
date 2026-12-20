@@ -1063,3 +1063,28 @@
     padding: 30px 20px;
   }
 }
+
+/* ==========================================================================
+   TEXT-IMAGE and IMAGE-TEXT on phones: separate cards with a gap, no overlap
+   ========================================================================== */
+@media (max-width: 767px) {
+  .image-text .row,
+  .text-image .row {
+    margin: 30px 16px 30px 16px;
+    gap: 16px;
+  }
+
+  /* the text boxes */
+  .image-text .row .col-6:has(.component-class-richtext),
+  .text-image .row .col-6:first-child {
+    border-radius: 24px;
+    padding: 20px;
+  }
+
+  /* the images */
+  .image-text .row .col-6:has(.component-class-image),
+  .text-image .row .col-6:last-child {
+    margin: 0px;
+    padding: 0px;
+  }
+}
