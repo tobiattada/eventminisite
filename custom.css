@@ -767,6 +767,12 @@
   row-gap: 30px !important;
 }
 
+@media (min-width: 1024px) {
+  .modals .row:has(> .col-3) {
+    row-gap: 50px !important;
+  }
+}
+
 .modals .row > .col-4,
 .modals .row > .col-6 {
   max-width: 245px;
