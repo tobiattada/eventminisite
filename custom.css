@@ -1320,3 +1320,28 @@
     line-height: 27px;
   }
 }
+
+/* ---- RESOURCES follow-ups: h4 colour fix, 20px gap, external-link icon on each card ---- */
+.resources .component-icon-row .icon-row-item .text h4,
+.resources .component-icon-row .icon-row-item .text h4 * {
+  color: var(--color-primary) !important;
+}
+
+.resources .component-icon-row .flex-container {
+  gap: 20px !important;
+}
+
+.resources .component-icon-row .flex-container .icon-row-item {
+  position: relative;
+}
+
+.resources .component-icon-row .flex-container .icon-row-item::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 24px;
+  height: 24px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 height=%2224%22 viewBox=%220 -960 960 960%22 width=%2224%22 fill=%22%231E3EAF%22%3E%3Cpath d=%22M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z%22/%3E%3C/svg%3E") no-repeat center / contain;
+  pointer-events: none;
+}
