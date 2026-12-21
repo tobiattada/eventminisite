@@ -496,17 +496,6 @@
   background-color: var(--color-primary);
 }
 
-/* ---- Extra padding: <div class="text-image extra-padding"> doubles the text box's left padding ---- */
-.text-image.extra-padding .row .col-6:first-child {
-  padding-left: 40px;          /* 2 x 20px */
-}
-
-@media (min-width: 1024px) {
-  .text-image.extra-padding .row .col-6:first-child {
-    padding-left: 120px;       /* 2 x 60px */
-  }
-}
-
 /* ==========================================================================
    .image-text  (reverse of .text-image: image on the left on desktop, text on the right;
    same look as .inspo-block.reverse). Works whichever column comes first in the HTML.
@@ -1384,4 +1373,69 @@
 
 .resources .component-icon-row .icon-row-item:hover .text::after {
   background: var(--color-accent);
+}
+
+/* ==========================================================================
+   TEXT-IMAGE / IMAGE-TEXT: the text box's outer side padding follows the site's standard side padding
+   (the same horizontal values as .bg-white and .extra-padding .row in app.css):
+   20px phones, 30px >=768, 60px >=1024, 80px >=1300, 10% >=1500
+   .text-image  -> left padding      .image-text -> right padding
+   .extra-padding has no side padding below 768px, so phones keep 20px there.
+   ========================================================================== */
+.text-image .row .col-6:first-child,
+.text-image.extra-padding .row .col-6:first-child {
+  padding-left: 20px;
+}
+
+.image-text .row .col-6:has(.component-class-richtext),
+.image-text.extra-padding .row .col-6:has(.component-class-richtext) {
+  padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+  .text-image .row .col-6:first-child,
+  .text-image.extra-padding .row .col-6:first-child {
+    padding-left: 30px;
+  }
+
+  .image-text .row .col-6:has(.component-class-richtext),
+  .image-text.extra-padding .row .col-6:has(.component-class-richtext) {
+    padding-right: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-image .row .col-6:first-child,
+  .text-image.extra-padding .row .col-6:first-child {
+    padding-left: 60px;
+  }
+
+  .image-text .row .col-6:has(.component-class-richtext),
+  .image-text.extra-padding .row .col-6:has(.component-class-richtext) {
+    padding-right: 60px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .text-image .row .col-6:first-child,
+  .text-image.extra-padding .row .col-6:first-child {
+    padding-left: 80px;
+  }
+
+  .image-text .row .col-6:has(.component-class-richtext),
+  .image-text.extra-padding .row .col-6:has(.component-class-richtext) {
+    padding-right: 80px;
+  }
+}
+
+@media (min-width: 1500px) {
+  .text-image .row .col-6:first-child,
+  .text-image.extra-padding .row .col-6:first-child {
+    padding-left: 10%;
+  }
+
+  .image-text .row .col-6:has(.component-class-richtext),
+  .image-text.extra-padding .row .col-6:has(.component-class-richtext) {
+    padding-right: 10%;
+  }
 }
