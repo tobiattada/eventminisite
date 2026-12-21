@@ -620,3 +620,9 @@ nav.navbar {
     transform: rotate(45deg);
   }
 }
+
+/* Donate and Account / Search are hidden for now */
+ul.round-nav,
+ul.user-nav {
+  display: none !important;
+}
