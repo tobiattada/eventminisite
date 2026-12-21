@@ -1475,3 +1475,8 @@
 .white-card.narrow.two-up .row .rich-text {
   padding: 0px;
 }
+
+/* .bg-dark = .bg-navy-blue (every rule is shared in app.css) with the dark text color as the background */
+.bg-dark {
+  background-color: var(--color-text);
+}

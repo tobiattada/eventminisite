@@ -761,7 +761,8 @@ h5.section-header-right {
   margin-left: 0;
 }
 
-.bg-navy-blue h4.section-header-center {
+.bg-navy-blue h4.section-header-center,
+.bg-dark h4.section-header-center {
   display: table;
   padding-bottom: 10px;
   margin-left: 0;
@@ -6241,32 +6242,38 @@ ul.stats-main.col2 li {
   direction: rtl;
 }
 
-.bg-navy-blue {
+.bg-navy-blue,
+.bg-dark {
   box-sizing: border-box;
   padding: 30px 20px;
   background-color: var(--color-primary-dark);
 }
 @media (min-width: 768px) {
-  .bg-navy-blue {
+  .bg-navy-blue,
+.bg-dark {
     padding: 30px 30px;
   }
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue {
+  .bg-navy-blue,
+.bg-dark {
     padding: 50px 60px;
   }
 }
 @media (min-width: 1300px) {
-  .bg-navy-blue {
+  .bg-navy-blue,
+.bg-dark {
     padding: 60px 80px;
   }
 }
 @media (min-width: 1500px) {
-  .bg-navy-blue {
+  .bg-navy-blue,
+.bg-dark {
     padding: 60px 10%;
   }
 }
-.bg-navy-blue .rich-text h1 {
+.bg-navy-blue .rich-text h1,
+.bg-dark .rich-text h1 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 40px;
@@ -6276,18 +6283,21 @@ ul.stats-main.col2 li {
   text-align: center;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text h1 {
+  .bg-navy-blue .rich-text h1,
+.bg-dark .rich-text h1 {
     font-size: 70px;
     line-height: 91px;
   }
 }
-.bg-navy-blue .rich-text h1.hebrew {
+.bg-navy-blue .rich-text h1.hebrew,
+.bg-dark .rich-text h1.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue .rich-text h2 {
+.bg-navy-blue .rich-text h2,
+.bg-dark .rich-text h2 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 32px;
@@ -6296,18 +6306,21 @@ ul.stats-main.col2 li {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text h2 {
+  .bg-navy-blue .rich-text h2,
+.bg-dark .rich-text h2 {
     font-size: 60px;
     line-height: 78px;
   }
 }
-.bg-navy-blue .rich-text h2.hebrew {
+.bg-navy-blue .rich-text h2.hebrew,
+.bg-dark .rich-text h2.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue .rich-text h3 {
+.bg-navy-blue .rich-text h3,
+.bg-dark .rich-text h3 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 28px;
@@ -6315,18 +6328,21 @@ ul.stats-main.col2 li {
   letter-spacing: 0%;
   color: var(--color-tint);
 }
-.bg-navy-blue .rich-text h3.hebrew {
+.bg-navy-blue .rich-text h3.hebrew,
+.bg-dark .rich-text h3.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text h3 {
+  .bg-navy-blue .rich-text h3,
+.bg-dark .rich-text h3 {
     font-size: 45px;
   }
 }
-.bg-navy-blue .rich-text h4 {
+.bg-navy-blue .rich-text h4,
+.bg-dark .rich-text h4 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 22px;
@@ -6335,18 +6351,21 @@ ul.stats-main.col2 li {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text h4 {
+  .bg-navy-blue .rich-text h4,
+.bg-dark .rich-text h4 {
     font-size: 32px;
     line-height: 42px;
   }
 }
-.bg-navy-blue .rich-text h4.hebrew {
+.bg-navy-blue .rich-text h4.hebrew,
+.bg-dark .rich-text h4.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue .rich-text h5 {
+.bg-navy-blue .rich-text h5,
+.bg-dark .rich-text h5 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -6355,18 +6374,21 @@ ul.stats-main.col2 li {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text h5 {
+  .bg-navy-blue .rich-text h5,
+.bg-dark .rich-text h5 {
     font-size: 24px;
     line-height: 32px;
   }
 }
-.bg-navy-blue .rich-text h5.hebrew {
+.bg-navy-blue .rich-text h5.hebrew,
+.bg-dark .rich-text h5.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue .rich-text h6 {
+.bg-navy-blue .rich-text h6,
+.bg-dark .rich-text h6 {
   font-family: "Outfit", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -6375,18 +6397,21 @@ ul.stats-main.col2 li {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text h6 {
+  .bg-navy-blue .rich-text h6,
+.bg-dark .rich-text h6 {
     font-size: 20px;
     line-height: 26px;
   }
 }
-.bg-navy-blue .rich-text h6.hebrew {
+.bg-navy-blue .rich-text h6.hebrew,
+.bg-dark .rich-text h6.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 700;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue .rich-text p {
+.bg-navy-blue .rich-text p,
+.bg-dark .rich-text p {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -6395,22 +6420,30 @@ ul.stats-main.col2 li {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text p {
+  .bg-navy-blue .rich-text p,
+.bg-dark .rich-text p {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue .rich-text p strong, .bg-navy-blue .rich-text p em, .bg-navy-blue .rich-text p b {
+.bg-navy-blue .rich-text p strong,
+.bg-dark .rich-text p strong,
+.bg-navy-blue .rich-text p em,
+.bg-dark .rich-text p em,
+.bg-navy-blue .rich-text p b,
+.bg-dark .rich-text p b {
   font-weight: 600;
   color: var(--color-bg-light);
 }
-.bg-navy-blue .rich-text p.hebrew {
+.bg-navy-blue .rich-text p.hebrew,
+.bg-dark .rich-text p.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue .rich-text p.large {
+.bg-navy-blue .rich-text p.large,
+.bg-dark .rich-text p.large {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 18px;
@@ -6418,22 +6451,30 @@ ul.stats-main.col2 li {
   letter-spacing: 0;
   color: var(--color-bg-light);
 }
-.bg-navy-blue .rich-text p.large strong, .bg-navy-blue .rich-text p.large em, .bg-navy-blue .rich-text p.large b {
+.bg-navy-blue .rich-text p.large strong,
+.bg-dark .rich-text p.large strong,
+.bg-navy-blue .rich-text p.large em,
+.bg-dark .rich-text p.large em,
+.bg-navy-blue .rich-text p.large b,
+.bg-dark .rich-text p.large b {
   font-weight: 600;
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue .rich-text p.large {
+  .bg-navy-blue .rich-text p.large,
+.bg-dark .rich-text p.large {
     font-size: 24px;
   }
 }
-.bg-navy-blue .rich-text p.large.hebrew {
+.bg-navy-blue .rich-text p.large.hebrew,
+.bg-dark .rich-text p.large.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 400;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text h1 {
+.bg-navy-blue.white-card .rich-text h1,
+.bg-dark.white-card .rich-text h1 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 40px;
@@ -6443,18 +6484,21 @@ ul.stats-main.col2 li {
   text-align: center;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text h1 {
+  .bg-navy-blue.white-card .rich-text h1,
+.bg-dark.white-card .rich-text h1 {
     font-size: 70px;
     line-height: 91px;
   }
 }
-.bg-navy-blue.white-card .rich-text h1.hebrew {
+.bg-navy-blue.white-card .rich-text h1.hebrew,
+.bg-dark.white-card .rich-text h1.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text h2 {
+.bg-navy-blue.white-card .rich-text h2,
+.bg-dark.white-card .rich-text h2 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 32px;
@@ -6463,18 +6507,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text h2 {
+  .bg-navy-blue.white-card .rich-text h2,
+.bg-dark.white-card .rich-text h2 {
     font-size: 60px;
     line-height: 78px;
   }
 }
-.bg-navy-blue.white-card .rich-text h2.hebrew {
+.bg-navy-blue.white-card .rich-text h2.hebrew,
+.bg-dark.white-card .rich-text h2.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text h3 {
+.bg-navy-blue.white-card .rich-text h3,
+.bg-dark.white-card .rich-text h3 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 28px;
@@ -6482,18 +6529,21 @@ ul.stats-main.col2 li {
   letter-spacing: 0%;
   color: var(--color-primary);
 }
-.bg-navy-blue.white-card .rich-text h3.hebrew {
+.bg-navy-blue.white-card .rich-text h3.hebrew,
+.bg-dark.white-card .rich-text h3.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text h3 {
+  .bg-navy-blue.white-card .rich-text h3,
+.bg-dark.white-card .rich-text h3 {
     font-size: 45px;
   }
 }
-.bg-navy-blue.white-card .rich-text h4 {
+.bg-navy-blue.white-card .rich-text h4,
+.bg-dark.white-card .rich-text h4 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 22px;
@@ -6502,18 +6552,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text h4 {
+  .bg-navy-blue.white-card .rich-text h4,
+.bg-dark.white-card .rich-text h4 {
     font-size: 32px;
     line-height: 42px;
   }
 }
-.bg-navy-blue.white-card .rich-text h4.hebrew {
+.bg-navy-blue.white-card .rich-text h4.hebrew,
+.bg-dark.white-card .rich-text h4.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text h5 {
+.bg-navy-blue.white-card .rich-text h5,
+.bg-dark.white-card .rich-text h5 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -6522,18 +6575,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary-dark);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text h5 {
+  .bg-navy-blue.white-card .rich-text h5,
+.bg-dark.white-card .rich-text h5 {
     font-size: 24px;
     line-height: 32px;
   }
 }
-.bg-navy-blue.white-card .rich-text h5.hebrew {
+.bg-navy-blue.white-card .rich-text h5.hebrew,
+.bg-dark.white-card .rich-text h5.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text h6 {
+.bg-navy-blue.white-card .rich-text h6,
+.bg-dark.white-card .rich-text h6 {
   font-family: "Outfit", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -6542,18 +6598,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary-dark);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text h6 {
+  .bg-navy-blue.white-card .rich-text h6,
+.bg-dark.white-card .rich-text h6 {
     font-size: 20px;
     line-height: 26px;
   }
 }
-.bg-navy-blue.white-card .rich-text h6.hebrew {
+.bg-navy-blue.white-card .rich-text h6.hebrew,
+.bg-dark.white-card .rich-text h6.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 700;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text p {
+.bg-navy-blue.white-card .rich-text p,
+.bg-dark.white-card .rich-text p {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -6562,22 +6621,30 @@ ul.stats-main.col2 li {
   color: var(--color-text);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text p {
+  .bg-navy-blue.white-card .rich-text p,
+.bg-dark.white-card .rich-text p {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.white-card .rich-text p strong, .bg-navy-blue.white-card .rich-text p em, .bg-navy-blue.white-card .rich-text p b {
+.bg-navy-blue.white-card .rich-text p strong,
+.bg-dark.white-card .rich-text p strong,
+.bg-navy-blue.white-card .rich-text p em,
+.bg-dark.white-card .rich-text p em,
+.bg-navy-blue.white-card .rich-text p b,
+.bg-dark.white-card .rich-text p b {
   font-weight: 600;
   color: var(--color-text);
 }
-.bg-navy-blue.white-card .rich-text p.hebrew {
+.bg-navy-blue.white-card .rich-text p.hebrew,
+.bg-dark.white-card .rich-text p.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.white-card .rich-text p.eyebrow {
+.bg-navy-blue.white-card .rich-text p.eyebrow,
+.bg-dark.white-card .rich-text p.eyebrow {
   font-family: "Outfit", sans-serif;
   font-weight: 400;
   font-size: 16px;
@@ -6586,22 +6653,30 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.white-card .rich-text p.eyebrow {
+  .bg-navy-blue.white-card .rich-text p.eyebrow,
+.bg-dark.white-card .rich-text p.eyebrow {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.white-card .rich-text p.eyebrow strong, .bg-navy-blue.white-card .rich-text p.eyebrow em, .bg-navy-blue.white-card .rich-text p.eyebrow b {
+.bg-navy-blue.white-card .rich-text p.eyebrow strong,
+.bg-dark.white-card .rich-text p.eyebrow strong,
+.bg-navy-blue.white-card .rich-text p.eyebrow em,
+.bg-dark.white-card .rich-text p.eyebrow em,
+.bg-navy-blue.white-card .rich-text p.eyebrow b,
+.bg-dark.white-card .rich-text p.eyebrow b {
   font-weight: 600;
   color: var(--color-primary);
 }
-.bg-navy-blue.white-card .rich-text p.eyebrow.hebrew {
+.bg-navy-blue.white-card .rich-text p.eyebrow.hebrew,
+.bg-dark.white-card .rich-text p.eyebrow.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text h1 {
+.bg-navy-blue.gray-card .rich-text h1,
+.bg-dark.gray-card .rich-text h1 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 40px;
@@ -6611,18 +6686,21 @@ ul.stats-main.col2 li {
   text-align: center;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text h1 {
+  .bg-navy-blue.gray-card .rich-text h1,
+.bg-dark.gray-card .rich-text h1 {
     font-size: 70px;
     line-height: 91px;
   }
 }
-.bg-navy-blue.gray-card .rich-text h1.hebrew {
+.bg-navy-blue.gray-card .rich-text h1.hebrew,
+.bg-dark.gray-card .rich-text h1.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text h2 {
+.bg-navy-blue.gray-card .rich-text h2,
+.bg-dark.gray-card .rich-text h2 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 32px;
@@ -6631,18 +6709,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text h2 {
+  .bg-navy-blue.gray-card .rich-text h2,
+.bg-dark.gray-card .rich-text h2 {
     font-size: 60px;
     line-height: 78px;
   }
 }
-.bg-navy-blue.gray-card .rich-text h2.hebrew {
+.bg-navy-blue.gray-card .rich-text h2.hebrew,
+.bg-dark.gray-card .rich-text h2.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text h3 {
+.bg-navy-blue.gray-card .rich-text h3,
+.bg-dark.gray-card .rich-text h3 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 28px;
@@ -6650,18 +6731,21 @@ ul.stats-main.col2 li {
   letter-spacing: 0%;
   color: var(--color-primary);
 }
-.bg-navy-blue.gray-card .rich-text h3.hebrew {
+.bg-navy-blue.gray-card .rich-text h3.hebrew,
+.bg-dark.gray-card .rich-text h3.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text h3 {
+  .bg-navy-blue.gray-card .rich-text h3,
+.bg-dark.gray-card .rich-text h3 {
     font-size: 45px;
   }
 }
-.bg-navy-blue.gray-card .rich-text h4 {
+.bg-navy-blue.gray-card .rich-text h4,
+.bg-dark.gray-card .rich-text h4 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 22px;
@@ -6670,18 +6754,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text h4 {
+  .bg-navy-blue.gray-card .rich-text h4,
+.bg-dark.gray-card .rich-text h4 {
     font-size: 32px;
     line-height: 42px;
   }
 }
-.bg-navy-blue.gray-card .rich-text h4.hebrew {
+.bg-navy-blue.gray-card .rich-text h4.hebrew,
+.bg-dark.gray-card .rich-text h4.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text h5 {
+.bg-navy-blue.gray-card .rich-text h5,
+.bg-dark.gray-card .rich-text h5 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -6690,18 +6777,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary-dark);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text h5 {
+  .bg-navy-blue.gray-card .rich-text h5,
+.bg-dark.gray-card .rich-text h5 {
     font-size: 24px;
     line-height: 32px;
   }
 }
-.bg-navy-blue.gray-card .rich-text h5.hebrew {
+.bg-navy-blue.gray-card .rich-text h5.hebrew,
+.bg-dark.gray-card .rich-text h5.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text h6 {
+.bg-navy-blue.gray-card .rich-text h6,
+.bg-dark.gray-card .rich-text h6 {
   font-family: "Outfit", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -6710,18 +6800,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary-dark);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text h6 {
+  .bg-navy-blue.gray-card .rich-text h6,
+.bg-dark.gray-card .rich-text h6 {
     font-size: 20px;
     line-height: 26px;
   }
 }
-.bg-navy-blue.gray-card .rich-text h6.hebrew {
+.bg-navy-blue.gray-card .rich-text h6.hebrew,
+.bg-dark.gray-card .rich-text h6.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 700;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text p {
+.bg-navy-blue.gray-card .rich-text p,
+.bg-dark.gray-card .rich-text p {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -6730,22 +6823,30 @@ ul.stats-main.col2 li {
   color: var(--color-text);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text p {
+  .bg-navy-blue.gray-card .rich-text p,
+.bg-dark.gray-card .rich-text p {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.gray-card .rich-text p strong, .bg-navy-blue.gray-card .rich-text p em, .bg-navy-blue.gray-card .rich-text p b {
+.bg-navy-blue.gray-card .rich-text p strong,
+.bg-dark.gray-card .rich-text p strong,
+.bg-navy-blue.gray-card .rich-text p em,
+.bg-dark.gray-card .rich-text p em,
+.bg-navy-blue.gray-card .rich-text p b,
+.bg-dark.gray-card .rich-text p b {
   font-weight: 600;
   color: var(--color-text);
 }
-.bg-navy-blue.gray-card .rich-text p.hebrew {
+.bg-navy-blue.gray-card .rich-text p.hebrew,
+.bg-dark.gray-card .rich-text p.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.gray-card .rich-text p.eyebrow {
+.bg-navy-blue.gray-card .rich-text p.eyebrow,
+.bg-dark.gray-card .rich-text p.eyebrow {
   font-family: "Outfit", sans-serif;
   font-weight: 400;
   font-size: 16px;
@@ -6754,22 +6855,30 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.gray-card .rich-text p.eyebrow {
+  .bg-navy-blue.gray-card .rich-text p.eyebrow,
+.bg-dark.gray-card .rich-text p.eyebrow {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.gray-card .rich-text p.eyebrow strong, .bg-navy-blue.gray-card .rich-text p.eyebrow em, .bg-navy-blue.gray-card .rich-text p.eyebrow b {
+.bg-navy-blue.gray-card .rich-text p.eyebrow strong,
+.bg-dark.gray-card .rich-text p.eyebrow strong,
+.bg-navy-blue.gray-card .rich-text p.eyebrow em,
+.bg-dark.gray-card .rich-text p.eyebrow em,
+.bg-navy-blue.gray-card .rich-text p.eyebrow b,
+.bg-dark.gray-card .rich-text p.eyebrow b {
   font-weight: 600;
   color: var(--color-primary);
 }
-.bg-navy-blue.gray-card .rich-text p.eyebrow.hebrew {
+.bg-navy-blue.gray-card .rich-text p.eyebrow.hebrew,
+.bg-dark.gray-card .rich-text p.eyebrow.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text h1 {
+.bg-navy-blue.lightblue-card .rich-text h1,
+.bg-dark.lightblue-card .rich-text h1 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 40px;
@@ -6779,18 +6888,21 @@ ul.stats-main.col2 li {
   text-align: center;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text h1 {
+  .bg-navy-blue.lightblue-card .rich-text h1,
+.bg-dark.lightblue-card .rich-text h1 {
     font-size: 70px;
     line-height: 91px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text h1.hebrew {
+.bg-navy-blue.lightblue-card .rich-text h1.hebrew,
+.bg-dark.lightblue-card .rich-text h1.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text h2 {
+.bg-navy-blue.lightblue-card .rich-text h2,
+.bg-dark.lightblue-card .rich-text h2 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 32px;
@@ -6799,18 +6911,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text h2 {
+  .bg-navy-blue.lightblue-card .rich-text h2,
+.bg-dark.lightblue-card .rich-text h2 {
     font-size: 60px;
     line-height: 78px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text h2.hebrew {
+.bg-navy-blue.lightblue-card .rich-text h2.hebrew,
+.bg-dark.lightblue-card .rich-text h2.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text h3 {
+.bg-navy-blue.lightblue-card .rich-text h3,
+.bg-dark.lightblue-card .rich-text h3 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 28px;
@@ -6818,18 +6933,21 @@ ul.stats-main.col2 li {
   letter-spacing: 0%;
   color: var(--color-primary);
 }
-.bg-navy-blue.lightblue-card .rich-text h3.hebrew {
+.bg-navy-blue.lightblue-card .rich-text h3.hebrew,
+.bg-dark.lightblue-card .rich-text h3.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text h3 {
+  .bg-navy-blue.lightblue-card .rich-text h3,
+.bg-dark.lightblue-card .rich-text h3 {
     font-size: 45px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text h4 {
+.bg-navy-blue.lightblue-card .rich-text h4,
+.bg-dark.lightblue-card .rich-text h4 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 22px;
@@ -6838,18 +6956,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text h4 {
+  .bg-navy-blue.lightblue-card .rich-text h4,
+.bg-dark.lightblue-card .rich-text h4 {
     font-size: 32px;
     line-height: 42px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text h4.hebrew {
+.bg-navy-blue.lightblue-card .rich-text h4.hebrew,
+.bg-dark.lightblue-card .rich-text h4.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text h5 {
+.bg-navy-blue.lightblue-card .rich-text h5,
+.bg-dark.lightblue-card .rich-text h5 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -6858,18 +6979,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary-dark);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text h5 {
+  .bg-navy-blue.lightblue-card .rich-text h5,
+.bg-dark.lightblue-card .rich-text h5 {
     font-size: 24px;
     line-height: 32px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text h5.hebrew {
+.bg-navy-blue.lightblue-card .rich-text h5.hebrew,
+.bg-dark.lightblue-card .rich-text h5.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text h6 {
+.bg-navy-blue.lightblue-card .rich-text h6,
+.bg-dark.lightblue-card .rich-text h6 {
   font-family: "Outfit", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -6878,18 +7002,21 @@ ul.stats-main.col2 li {
   color: var(--color-primary-dark);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text h6 {
+  .bg-navy-blue.lightblue-card .rich-text h6,
+.bg-dark.lightblue-card .rich-text h6 {
     font-size: 20px;
     line-height: 26px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text h6.hebrew {
+.bg-navy-blue.lightblue-card .rich-text h6.hebrew,
+.bg-dark.lightblue-card .rich-text h6.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 700;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text p {
+.bg-navy-blue.lightblue-card .rich-text p,
+.bg-dark.lightblue-card .rich-text p {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -6898,22 +7025,30 @@ ul.stats-main.col2 li {
   color: var(--color-text);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text p {
+  .bg-navy-blue.lightblue-card .rich-text p,
+.bg-dark.lightblue-card .rich-text p {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text p strong, .bg-navy-blue.lightblue-card .rich-text p em, .bg-navy-blue.lightblue-card .rich-text p b {
+.bg-navy-blue.lightblue-card .rich-text p strong,
+.bg-dark.lightblue-card .rich-text p strong,
+.bg-navy-blue.lightblue-card .rich-text p em,
+.bg-dark.lightblue-card .rich-text p em,
+.bg-navy-blue.lightblue-card .rich-text p b,
+.bg-dark.lightblue-card .rich-text p b {
   font-weight: 600;
   color: var(--color-text);
 }
-.bg-navy-blue.lightblue-card .rich-text p.hebrew {
+.bg-navy-blue.lightblue-card .rich-text p.hebrew,
+.bg-dark.lightblue-card .rich-text p.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.lightblue-card .rich-text p.eyebrow {
+.bg-navy-blue.lightblue-card .rich-text p.eyebrow,
+.bg-dark.lightblue-card .rich-text p.eyebrow {
   font-family: "Outfit", sans-serif;
   font-weight: 400;
   font-size: 16px;
@@ -6922,16 +7057,23 @@ ul.stats-main.col2 li {
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.lightblue-card .rich-text p.eyebrow {
+  .bg-navy-blue.lightblue-card .rich-text p.eyebrow,
+.bg-dark.lightblue-card .rich-text p.eyebrow {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.lightblue-card .rich-text p.eyebrow strong, .bg-navy-blue.lightblue-card .rich-text p.eyebrow em, .bg-navy-blue.lightblue-card .rich-text p.eyebrow b {
+.bg-navy-blue.lightblue-card .rich-text p.eyebrow strong,
+.bg-dark.lightblue-card .rich-text p.eyebrow strong,
+.bg-navy-blue.lightblue-card .rich-text p.eyebrow em,
+.bg-dark.lightblue-card .rich-text p.eyebrow em,
+.bg-navy-blue.lightblue-card .rich-text p.eyebrow b,
+.bg-dark.lightblue-card .rich-text p.eyebrow b {
   font-weight: 600;
   color: var(--color-primary);
 }
-.bg-navy-blue.lightblue-card .rich-text p.eyebrow.hebrew {
+.bg-navy-blue.lightblue-card .rich-text p.eyebrow.hebrew,
+.bg-dark.lightblue-card .rich-text p.eyebrow.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
@@ -8843,32 +8985,44 @@ ul.stats-main.col2 li {
   direction: rtl;
 }
 
-.white-card, .bg-navy-blue .white-card {
+.white-card,
+.bg-navy-blue .white-card,
+.bg-dark .white-card {
   box-sizing: border-box;
   padding: 30px 20px;
   margin: 0px;
 }
 @media (min-width: 768px) {
-  .white-card, .bg-navy-blue .white-card {
+  .white-card,
+.bg-navy-blue .white-card,
+.bg-dark .white-card {
     padding: 30px 30px;
   }
 }
 @media (min-width: 1024px) {
-  .white-card, .bg-navy-blue .white-card {
+  .white-card,
+.bg-navy-blue .white-card,
+.bg-dark .white-card {
     padding: 50px 60px;
   }
 }
 @media (min-width: 1300px) {
-  .white-card, .bg-navy-blue .white-card {
+  .white-card,
+.bg-navy-blue .white-card,
+.bg-dark .white-card {
     padding: 60px 80px;
   }
 }
 @media (min-width: 1500px) {
-  .white-card, .bg-navy-blue .white-card {
+  .white-card,
+.bg-navy-blue .white-card,
+.bg-dark .white-card {
     padding: 60px 10%;
   }
 }
-.white-card .row, .bg-navy-blue .white-card .row {
+.white-card .row,
+.bg-navy-blue .white-card .row,
+.bg-dark .white-card .row {
   box-shadow: 0px 6px 20px 5px #0000000f;
   position: relative;
   margin: 0 auto;
@@ -8878,46 +9032,99 @@ ul.stats-main.col2 li {
   width: auto;
 }
 @media (min-width: 1024px) {
-  .white-card .row .rich-text p.align-center, .white-card .row .rich-text h4.align-center, .white-card .row .rich-text h5.align-center, .white-card .row .rich-text h6.align-center, .bg-navy-blue .white-card .row .rich-text p.align-center, .bg-navy-blue .white-card .row .rich-text h4.align-center, .bg-navy-blue .white-card .row .rich-text h5.align-center, .bg-navy-blue .white-card .row .rich-text h6.align-center {
+  .white-card .row .rich-text p.align-center,
+.white-card .row .rich-text h4.align-center,
+.white-card .row .rich-text h5.align-center,
+.white-card .row .rich-text h6.align-center,
+.bg-navy-blue .white-card .row .rich-text p.align-center,
+.bg-dark .white-card .row .rich-text p.align-center,
+.bg-navy-blue .white-card .row .rich-text h4.align-center,
+.bg-dark .white-card .row .rich-text h4.align-center,
+.bg-navy-blue .white-card .row .rich-text h5.align-center,
+.bg-dark .white-card .row .rich-text h5.align-center,
+.bg-navy-blue .white-card .row .rich-text h6.align-center,
+.bg-dark .white-card .row .rich-text h6.align-center {
     max-width: 87%;
   }
 }
 @media (min-width: 1300px) {
-  .white-card .row .rich-text p.align-center, .white-card .row .rich-text h4.align-center, .white-card .row .rich-text h5.align-center, .white-card .row .rich-text h6.align-center, .bg-navy-blue .white-card .row .rich-text p.align-center, .bg-navy-blue .white-card .row .rich-text h4.align-center, .bg-navy-blue .white-card .row .rich-text h5.align-center, .bg-navy-blue .white-card .row .rich-text h6.align-center {
+  .white-card .row .rich-text p.align-center,
+.white-card .row .rich-text h4.align-center,
+.white-card .row .rich-text h5.align-center,
+.white-card .row .rich-text h6.align-center,
+.bg-navy-blue .white-card .row .rich-text p.align-center,
+.bg-dark .white-card .row .rich-text p.align-center,
+.bg-navy-blue .white-card .row .rich-text h4.align-center,
+.bg-dark .white-card .row .rich-text h4.align-center,
+.bg-navy-blue .white-card .row .rich-text h5.align-center,
+.bg-dark .white-card .row .rich-text h5.align-center,
+.bg-navy-blue .white-card .row .rich-text h6.align-center,
+.bg-dark .white-card .row .rich-text h6.align-center {
     max-width: 85%;
   }
 }
-.white-card .row .rich-text, .white-card .row .component-icon-row, .bg-navy-blue .white-card .row .rich-text, .bg-navy-blue .white-card .row .component-icon-row {
+.white-card .row .rich-text,
+.white-card .row .component-icon-row,
+.bg-navy-blue .white-card .row .rich-text,
+.bg-dark .white-card .row .rich-text,
+.bg-navy-blue .white-card .row .component-icon-row,
+.bg-dark .white-card .row .component-icon-row {
   box-sizing: border-box;
   padding: 30px 20px;
 }
 @media (min-width: 768px) {
-  .white-card .row .rich-text, .white-card .row .component-icon-row, .bg-navy-blue .white-card .row .rich-text, .bg-navy-blue .white-card .row .component-icon-row {
+  .white-card .row .rich-text,
+.white-card .row .component-icon-row,
+.bg-navy-blue .white-card .row .rich-text,
+.bg-dark .white-card .row .rich-text,
+.bg-navy-blue .white-card .row .component-icon-row,
+.bg-dark .white-card .row .component-icon-row {
     padding: 30px 30px;
   }
 }
 @media (min-width: 1024px) {
-  .white-card .row .rich-text, .white-card .row .component-icon-row, .bg-navy-blue .white-card .row .rich-text, .bg-navy-blue .white-card .row .component-icon-row {
+  .white-card .row .rich-text,
+.white-card .row .component-icon-row,
+.bg-navy-blue .white-card .row .rich-text,
+.bg-dark .white-card .row .rich-text,
+.bg-navy-blue .white-card .row .component-icon-row,
+.bg-dark .white-card .row .component-icon-row {
     padding: 50px 60px;
   }
 }
 @media (min-width: 1300px) {
-  .white-card .row .rich-text, .white-card .row .component-icon-row, .bg-navy-blue .white-card .row .rich-text, .bg-navy-blue .white-card .row .component-icon-row {
+  .white-card .row .rich-text,
+.white-card .row .component-icon-row,
+.bg-navy-blue .white-card .row .rich-text,
+.bg-dark .white-card .row .rich-text,
+.bg-navy-blue .white-card .row .component-icon-row,
+.bg-dark .white-card .row .component-icon-row {
     padding: 60px 80px;
   }
 }
 @media (min-width: 1500px) {
-  .white-card .row .rich-text, .white-card .row .component-icon-row, .bg-navy-blue .white-card .row .rich-text, .bg-navy-blue .white-card .row .component-icon-row {
+  .white-card .row .rich-text,
+.white-card .row .component-icon-row,
+.bg-navy-blue .white-card .row .rich-text,
+.bg-dark .white-card .row .rich-text,
+.bg-navy-blue .white-card .row .component-icon-row,
+.bg-dark .white-card .row .component-icon-row {
     padding: 60px 10%;
   }
 }
-.white-card.overlap .row, .bg-navy-blue .white-card.overlap .row {
+.white-card.overlap .row,
+.bg-navy-blue .white-card.overlap .row,
+.bg-dark .white-card.overlap .row {
   margin-top: -120px;
 }
-.white-card .row .rich-text, .bg-navy-blue .white-card .row .rich-text {
+.white-card .row .rich-text,
+.bg-navy-blue .white-card .row .rich-text,
+.bg-dark .white-card .row .rich-text {
   margin-bottom: 0px;
 }
-.white-card.features .rich-text, .bg-navy-blue .white-card.features .rich-text {
+.white-card.features .rich-text,
+.bg-navy-blue .white-card.features .rich-text,
+.bg-dark .white-card.features .rich-text {
   padding: 0px;
 }
 
@@ -8999,32 +9206,44 @@ ul.stats-main.col2 li {
   margin-bottom: 0px;
 }
 
-.gray-card, .bg-navy-blue .gray-card {
+.gray-card,
+.bg-navy-blue .gray-card,
+.bg-dark .gray-card {
   box-sizing: border-box;
   padding: 30px 20px;
   margin: 0px;
 }
 @media (min-width: 768px) {
-  .gray-card, .bg-navy-blue .gray-card {
+  .gray-card,
+.bg-navy-blue .gray-card,
+.bg-dark .gray-card {
     padding: 30px 30px;
   }
 }
 @media (min-width: 1024px) {
-  .gray-card, .bg-navy-blue .gray-card {
+  .gray-card,
+.bg-navy-blue .gray-card,
+.bg-dark .gray-card {
     padding: 50px 60px;
   }
 }
 @media (min-width: 1300px) {
-  .gray-card, .bg-navy-blue .gray-card {
+  .gray-card,
+.bg-navy-blue .gray-card,
+.bg-dark .gray-card {
     padding: 60px 80px;
   }
 }
 @media (min-width: 1500px) {
-  .gray-card, .bg-navy-blue .gray-card {
+  .gray-card,
+.bg-navy-blue .gray-card,
+.bg-dark .gray-card {
     padding: 60px 10%;
   }
 }
-.gray-card .row, .bg-navy-blue .gray-card .row {
+.gray-card .row,
+.bg-navy-blue .gray-card .row,
+.bg-dark .gray-card .row {
   box-shadow: 0px 6px 20px 5px #0000000f;
   position: relative;
   margin: 0 auto;
@@ -9034,43 +9253,94 @@ ul.stats-main.col2 li {
   width: auto;
 }
 @media (min-width: 1024px) {
-  .gray-card .row .rich-text p.align-center, .gray-card .row .rich-text h4.align-center, .gray-card .row .rich-text h5.align-center, .gray-card .row .rich-text h6.align-center, .bg-navy-blue .gray-card .row .rich-text p.align-center, .bg-navy-blue .gray-card .row .rich-text h4.align-center, .bg-navy-blue .gray-card .row .rich-text h5.align-center, .bg-navy-blue .gray-card .row .rich-text h6.align-center {
+  .gray-card .row .rich-text p.align-center,
+.gray-card .row .rich-text h4.align-center,
+.gray-card .row .rich-text h5.align-center,
+.gray-card .row .rich-text h6.align-center,
+.bg-navy-blue .gray-card .row .rich-text p.align-center,
+.bg-dark .gray-card .row .rich-text p.align-center,
+.bg-navy-blue .gray-card .row .rich-text h4.align-center,
+.bg-dark .gray-card .row .rich-text h4.align-center,
+.bg-navy-blue .gray-card .row .rich-text h5.align-center,
+.bg-dark .gray-card .row .rich-text h5.align-center,
+.bg-navy-blue .gray-card .row .rich-text h6.align-center,
+.bg-dark .gray-card .row .rich-text h6.align-center {
     max-width: 87%;
   }
 }
 @media (min-width: 1300px) {
-  .gray-card .row .rich-text p.align-center, .gray-card .row .rich-text h4.align-center, .gray-card .row .rich-text h5.align-center, .gray-card .row .rich-text h6.align-center, .bg-navy-blue .gray-card .row .rich-text p.align-center, .bg-navy-blue .gray-card .row .rich-text h4.align-center, .bg-navy-blue .gray-card .row .rich-text h5.align-center, .bg-navy-blue .gray-card .row .rich-text h6.align-center {
+  .gray-card .row .rich-text p.align-center,
+.gray-card .row .rich-text h4.align-center,
+.gray-card .row .rich-text h5.align-center,
+.gray-card .row .rich-text h6.align-center,
+.bg-navy-blue .gray-card .row .rich-text p.align-center,
+.bg-dark .gray-card .row .rich-text p.align-center,
+.bg-navy-blue .gray-card .row .rich-text h4.align-center,
+.bg-dark .gray-card .row .rich-text h4.align-center,
+.bg-navy-blue .gray-card .row .rich-text h5.align-center,
+.bg-dark .gray-card .row .rich-text h5.align-center,
+.bg-navy-blue .gray-card .row .rich-text h6.align-center,
+.bg-dark .gray-card .row .rich-text h6.align-center {
     max-width: 85%;
   }
 }
-.gray-card .row .rich-text, .gray-card .row .component-icon-row, .bg-navy-blue .gray-card .row .rich-text, .bg-navy-blue .gray-card .row .component-icon-row {
+.gray-card .row .rich-text,
+.gray-card .row .component-icon-row,
+.bg-navy-blue .gray-card .row .rich-text,
+.bg-dark .gray-card .row .rich-text,
+.bg-navy-blue .gray-card .row .component-icon-row,
+.bg-dark .gray-card .row .component-icon-row {
   box-sizing: border-box;
   padding: 30px 20px;
 }
 @media (min-width: 768px) {
-  .gray-card .row .rich-text, .gray-card .row .component-icon-row, .bg-navy-blue .gray-card .row .rich-text, .bg-navy-blue .gray-card .row .component-icon-row {
+  .gray-card .row .rich-text,
+.gray-card .row .component-icon-row,
+.bg-navy-blue .gray-card .row .rich-text,
+.bg-dark .gray-card .row .rich-text,
+.bg-navy-blue .gray-card .row .component-icon-row,
+.bg-dark .gray-card .row .component-icon-row {
     padding: 30px 30px;
   }
 }
 @media (min-width: 1024px) {
-  .gray-card .row .rich-text, .gray-card .row .component-icon-row, .bg-navy-blue .gray-card .row .rich-text, .bg-navy-blue .gray-card .row .component-icon-row {
+  .gray-card .row .rich-text,
+.gray-card .row .component-icon-row,
+.bg-navy-blue .gray-card .row .rich-text,
+.bg-dark .gray-card .row .rich-text,
+.bg-navy-blue .gray-card .row .component-icon-row,
+.bg-dark .gray-card .row .component-icon-row {
     padding: 50px 60px;
   }
 }
 @media (min-width: 1300px) {
-  .gray-card .row .rich-text, .gray-card .row .component-icon-row, .bg-navy-blue .gray-card .row .rich-text, .bg-navy-blue .gray-card .row .component-icon-row {
+  .gray-card .row .rich-text,
+.gray-card .row .component-icon-row,
+.bg-navy-blue .gray-card .row .rich-text,
+.bg-dark .gray-card .row .rich-text,
+.bg-navy-blue .gray-card .row .component-icon-row,
+.bg-dark .gray-card .row .component-icon-row {
     padding: 60px 80px;
   }
 }
 @media (min-width: 1500px) {
-  .gray-card .row .rich-text, .gray-card .row .component-icon-row, .bg-navy-blue .gray-card .row .rich-text, .bg-navy-blue .gray-card .row .component-icon-row {
+  .gray-card .row .rich-text,
+.gray-card .row .component-icon-row,
+.bg-navy-blue .gray-card .row .rich-text,
+.bg-dark .gray-card .row .rich-text,
+.bg-navy-blue .gray-card .row .component-icon-row,
+.bg-dark .gray-card .row .component-icon-row {
     padding: 60px 10%;
   }
 }
-.gray-card.overlap .row, .bg-navy-blue .gray-card.overlap .row {
+.gray-card.overlap .row,
+.bg-navy-blue .gray-card.overlap .row,
+.bg-dark .gray-card.overlap .row {
   margin-top: -120px;
 }
-.gray-card .row .rich-text, .bg-navy-blue .gray-card .row .rich-text {
+.gray-card .row .rich-text,
+.bg-navy-blue .gray-card .row .rich-text,
+.bg-dark .gray-card .row .rich-text {
   margin-bottom: 0px;
 }
 
@@ -9377,18 +9647,26 @@ ul.stats-main.col2 li {
   }
 }
 
-.bg-navy-blue .icon-row-item, .bg-primary-blue .icon-row-item {
+.bg-navy-blue .icon-row-item,
+.bg-dark .icon-row-item,
+.bg-primary-blue .icon-row-item {
   background: var(--color-tint);
 }
-.bg-navy-blue .icon-row-item .text *, .bg-primary-blue .icon-row-item .text * {
+.bg-navy-blue .icon-row-item .text *,
+.bg-dark .icon-row-item .text *,
+.bg-primary-blue .icon-row-item .text * {
   color: var(--color-primary);
   margin: 0px;
   text-transform: none;
 }
-.bg-navy-blue .icon-row-item .text h4, .bg-primary-blue .icon-row-item .text h4 {
+.bg-navy-blue .icon-row-item .text h4,
+.bg-dark .icon-row-item .text h4,
+.bg-primary-blue .icon-row-item .text h4 {
   color: var(--color-primary);
 }
-.bg-navy-blue .icon-row-item .text p, .bg-primary-blue .icon-row-item .text p {
+.bg-navy-blue .icon-row-item .text p,
+.bg-dark .icon-row-item .text p,
+.bg-primary-blue .icon-row-item .text p {
   color: var(--color-text);
 }
 
@@ -9571,10 +9849,14 @@ ul.stats-main.col2 li {
 .view-more-bar .row .col-12 .component-button .button.btn-black span {
   padding: 0px;
 }
-.view-more-bar.bg-light, .view-more-bar.bg-navy-blue {
+.view-more-bar.bg-light,
+.view-more-bar.bg-navy-blue,
+.view-more-bar.bg-dark {
   padding-bottom: 0px !important;
 }
-.view-more-bar.bg-light .row, .view-more-bar.bg-navy-blue .row {
+.view-more-bar.bg-light .row,
+.view-more-bar.bg-navy-blue .row,
+.view-more-bar.bg-dark .row {
   padding: 0px;
 }
 .view-more-bar.extra-padding .row {
@@ -11700,18 +11982,23 @@ div.two-videos {
   width: auto;
 }
 
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box,
+.bg-dark.feature-posts .component-feature .home-boxes .box {
   border-radius: 24px;
   border: 0px solid var(--color-bg-light);
   background: var(--color-primary-dark);
   padding: 20px;
   max-width: none !important;
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body {
   padding: 0px;
   padding-top: 2px;
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title a {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body h4.title,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title a,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body h4.title a {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -11721,18 +12008,27 @@ div.two-videos {
   text-transform: none !important;
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title a {
+  .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body h4.title,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title a,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body h4.title a {
     font-size: 24px;
     line-height: 32px;
   }
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title.hebrew, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title a.hebrew {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title.hebrew,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body h4.title.hebrew,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body h4.title a.hebrew,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body h4.title a.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p a {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -11741,22 +12037,40 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a {
+  .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p a {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p strong, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p em, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p b, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a strong, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a em, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a b {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p strong,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p strong,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p em,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p em,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p b,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p b,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a strong,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p a strong,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a em,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p a em,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a b,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p a b {
   font-weight: 600;
   color: var(--color-bg-light);
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p.hebrew, .bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a.hebrew {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p.hebrew,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p.hebrew,
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .body .text p a.hebrew,
+.bg-dark.feature-posts .component-feature .home-boxes .box .body .text p a.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.bg-navy-blue.feature-posts .component-feature .home-boxes .box .image img {
+.bg-navy-blue.feature-posts .component-feature .home-boxes .box .image img,
+.bg-dark.feature-posts .component-feature .home-boxes .box .image img {
   height: 250px;
   border-radius: 24px;
   overflow: hidden;
@@ -16318,7 +16632,8 @@ div.two-videos {
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue h1 {
+.basic.bg-navy-blue h1,
+.basic.bg-dark h1 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 40px;
@@ -16328,18 +16643,21 @@ div.two-videos {
   text-align: center;
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue h1 {
+  .basic.bg-navy-blue h1,
+.basic.bg-dark h1 {
     font-size: 70px;
     line-height: 91px;
   }
 }
-.basic.bg-navy-blue h1.hebrew {
+.basic.bg-navy-blue h1.hebrew,
+.basic.bg-dark h1.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue h2 {
+.basic.bg-navy-blue h2,
+.basic.bg-dark h2 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 32px;
@@ -16348,18 +16666,21 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue h2 {
+  .basic.bg-navy-blue h2,
+.basic.bg-dark h2 {
     font-size: 60px;
     line-height: 78px;
   }
 }
-.basic.bg-navy-blue h2.hebrew {
+.basic.bg-navy-blue h2.hebrew,
+.basic.bg-dark h2.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue h3 {
+.basic.bg-navy-blue h3,
+.basic.bg-dark h3 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 28px;
@@ -16367,18 +16688,21 @@ div.two-videos {
   letter-spacing: 0%;
   color: var(--color-bg-light);
 }
-.basic.bg-navy-blue h3.hebrew {
+.basic.bg-navy-blue h3.hebrew,
+.basic.bg-dark h3.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue h3 {
+  .basic.bg-navy-blue h3,
+.basic.bg-dark h3 {
     font-size: 45px;
   }
 }
-.basic.bg-navy-blue h4 {
+.basic.bg-navy-blue h4,
+.basic.bg-dark h4 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 22px;
@@ -16387,18 +16711,21 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue h4 {
+  .basic.bg-navy-blue h4,
+.basic.bg-dark h4 {
     font-size: 32px;
     line-height: 42px;
   }
 }
-.basic.bg-navy-blue h4.hebrew {
+.basic.bg-navy-blue h4.hebrew,
+.basic.bg-dark h4.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue h5 {
+.basic.bg-navy-blue h5,
+.basic.bg-dark h5 {
   font-family: "Outfit", sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -16407,18 +16734,21 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue h5 {
+  .basic.bg-navy-blue h5,
+.basic.bg-dark h5 {
     font-size: 24px;
     line-height: 32px;
   }
 }
-.basic.bg-navy-blue h5.hebrew {
+.basic.bg-navy-blue h5.hebrew,
+.basic.bg-dark h5.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue h6 {
+.basic.bg-navy-blue h6,
+.basic.bg-dark h6 {
   font-family: "Outfit", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -16427,18 +16757,21 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue h6 {
+  .basic.bg-navy-blue h6,
+.basic.bg-dark h6 {
     font-size: 20px;
     line-height: 26px;
   }
 }
-.basic.bg-navy-blue h6.hebrew {
+.basic.bg-navy-blue h6.hebrew,
+.basic.bg-dark h6.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 700;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue p {
+.basic.bg-navy-blue p,
+.basic.bg-dark p {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -16447,22 +16780,30 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue p {
+  .basic.bg-navy-blue p,
+.basic.bg-dark p {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.basic.bg-navy-blue p strong, .basic.bg-navy-blue p em, .basic.bg-navy-blue p b {
+.basic.bg-navy-blue p strong,
+.basic.bg-dark p strong,
+.basic.bg-navy-blue p em,
+.basic.bg-dark p em,
+.basic.bg-navy-blue p b,
+.basic.bg-dark p b {
   font-weight: 600;
   color: var(--color-bg-light);
 }
-.basic.bg-navy-blue p.hebrew {
+.basic.bg-navy-blue p.hebrew,
+.basic.bg-dark p.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue p b {
+.basic.bg-navy-blue p b,
+.basic.bg-dark p b {
   font-family: "Outfit", sans-serif;
   font-weight: 400;
   font-size: 16px;
@@ -16471,22 +16812,30 @@ div.two-videos {
   color: var(--color-bg-light);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue p b {
+  .basic.bg-navy-blue p b,
+.basic.bg-dark p b {
     font-size: 18px;
     line-height: 27px;
   }
 }
-.basic.bg-navy-blue p b strong, .basic.bg-navy-blue p b em, .basic.bg-navy-blue p b b {
+.basic.bg-navy-blue p b strong,
+.basic.bg-dark p b strong,
+.basic.bg-navy-blue p b em,
+.basic.bg-dark p b em,
+.basic.bg-navy-blue p b b,
+.basic.bg-dark p b b {
   font-weight: 600;
   color: var(--color-bg-light);
 }
-.basic.bg-navy-blue p b.hebrew {
+.basic.bg-navy-blue p b.hebrew,
+.basic.bg-dark p b.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 600;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue p.large {
+.basic.bg-navy-blue p.large,
+.basic.bg-dark p.large {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 18px;
@@ -16494,22 +16843,30 @@ div.two-videos {
   letter-spacing: 0;
   color: var(--color-bg-light);
 }
-.basic.bg-navy-blue p.large strong, .basic.bg-navy-blue p.large em, .basic.bg-navy-blue p.large b {
+.basic.bg-navy-blue p.large strong,
+.basic.bg-dark p.large strong,
+.basic.bg-navy-blue p.large em,
+.basic.bg-dark p.large em,
+.basic.bg-navy-blue p.large b,
+.basic.bg-dark p.large b {
   font-weight: 600;
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue p.large {
+  .basic.bg-navy-blue p.large,
+.basic.bg-dark p.large {
     font-size: 24px;
   }
 }
-.basic.bg-navy-blue p.large.hebrew {
+.basic.bg-navy-blue p.large.hebrew,
+.basic.bg-dark p.large.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 400;
   text-align: right;
   direction: rtl;
 }
-.basic.bg-navy-blue p.large b {
+.basic.bg-navy-blue p.large b,
+.basic.bg-dark p.large b {
   font-family: "Outfit", sans-serif;
   font-weight: 300;
   font-size: 18px;
@@ -16518,16 +16875,23 @@ div.two-videos {
   color: var(--color-bg-light);
   font-weight: 500;
 }
-.basic.bg-navy-blue p.large b strong, .basic.bg-navy-blue p.large b em, .basic.bg-navy-blue p.large b b {
+.basic.bg-navy-blue p.large b strong,
+.basic.bg-dark p.large b strong,
+.basic.bg-navy-blue p.large b em,
+.basic.bg-dark p.large b em,
+.basic.bg-navy-blue p.large b b,
+.basic.bg-dark p.large b b {
   font-weight: 600;
   color: var(--color-primary);
 }
 @media (min-width: 1024px) {
-  .basic.bg-navy-blue p.large b {
+  .basic.bg-navy-blue p.large b,
+.basic.bg-dark p.large b {
     font-size: 24px;
   }
 }
-.basic.bg-navy-blue p.large b.hebrew {
+.basic.bg-navy-blue p.large b.hebrew,
+.basic.bg-dark p.large b.hebrew {
   font-family: "Noto Sans Hebrew", sans-serif !important;
   font-weight: 400;
   text-align: right;
