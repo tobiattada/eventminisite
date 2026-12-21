@@ -6,3 +6,7 @@ header.page-header {
   max-width: none;
   width: 100%;
 }
+
+.header-wrap, .navs, div.navs nav {
+  display: block;
+}
