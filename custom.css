@@ -1480,3 +1480,17 @@
 .bg-dark {
   background-color: var(--color-text);
 }
+
+/* ---- Footer ---- */
+footer#page-footer {
+  display: none;
+}
+
+.custom-footer .row {
+  display: flex;
+}
+
+.custom-footer img {
+  max-width: 350px;
+  margin-top: 20px;
+}
