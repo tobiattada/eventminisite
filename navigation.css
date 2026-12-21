@@ -282,6 +282,79 @@
   margin: 10px 10px 5px;
 }
 
+/* ---------- Phones and tablets: same open-menu look as nav.navbar (CSS only, the platform script still does the opening) ----------
+   The platform script shows/hides .navs by setting style="display: block|none", so
+   .navs[style*="block"] is used below as the "menu is open" state. */
+@media (max-width: 1023px) {
+  /* logo and the menu button stay above the open menu */
+  .sticky-header-container .mobile-top-wrapper-cell {
+    position: relative;
+    z-index: 5000;
+  }
+
+  /* hamburger -> X while the menu is open (drawn with ::before / ::after, same as .navbar__toggle) */
+  .sticky-header-container .menu-btn::before,
+  .sticky-header-container .menu-btn::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 16px;
+    width: 18px;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--color-primary-dark);
+    opacity: 0;
+    transition: 0.3s;
+  }
+
+  .sticky-header-container:has(.navs[style*="block"]) .menu-btn {
+    background: none !important;
+  }
+
+  .sticky-header-container:has(.navs[style*="block"]) .menu-btn::before {
+    opacity: 1;
+    transform: rotate(45deg);
+  }
+
+  .sticky-header-container:has(.navs[style*="block"]) .menu-btn::after {
+    opacity: 1;
+    transform: rotate(-45deg);
+  }
+
+  /* open menu = full-screen white panel (same as .nav-menu.open) */
+  .sticky-header-container .navs[style*="block"] {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 4000;
+    box-sizing: border-box;
+    padding: 25% 20px;
+    background: #ffffff;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sticky-header-container .navs[style*="block"] nav.main-nav .shell > ul {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sticky-header-container .navs[style*="block"] nav.main-nav .shell > ul {
+    gap: 30px;                        /* same as .nav-menu.open on tablets */
+  }
+
+  .sticky-header-container nav.main-nav li > a,
+  .sticky-header-container nav.main-nav li > .nav-type-text-item {
+    padding: 22px 10px;
+  }
+}
+
 /* ---------- Desktop (1024px and up): one row like nav.navbar ---------- */
 @media (min-width: 1024px) {
   .sticky-header-container {
