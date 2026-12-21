@@ -542,3 +542,8 @@
     cursor: pointer;
   }
 }
+
+/* the site's own nav.navbar is hidden for now */
+nav.navbar {
+  display: none !important;
+}
