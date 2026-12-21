@@ -1482,7 +1482,7 @@
 }
 
 /* ---- Footer ---- */
-footer#page-footer {
+footer.page-footer {
   display: none;
 }
 
