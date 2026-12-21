@@ -547,3 +547,76 @@
 nav.navbar {
   display: none !important;
 }
+
+/* ==========================================================================
+   Menu shows only the sub pages of the FIRST top-level item
+   (the HTML can't change, so the other top-level items and the first item's own label are hidden,
+   and the first item's dropdown list becomes the menu itself).
+   ========================================================================== */
+.sticky-header-container nav.main-nav .shell > ul > li:not(:first-child) {
+  display: none !important;
+}
+
+.sticky-header-container nav.main-nav .shell > ul > li:first-child > a,
+.sticky-header-container nav.main-nav .shell > ul > li:first-child > .nav-type-text-item {
+  display: none !important;
+}
+
+/* the first item and its dropdown lose their boxes, so the sub pages become the menu items */
+.sticky-header-container nav.main-nav .shell > ul > li:first-child,
+.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd,
+.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul {
+  display: contents !important;
+}
+
+/* the sub pages look like the top-level menu items did (phones first) */
+.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a,
+.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .nav-type-text-item {
+  padding: 15px 10px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a,
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .nav-type-text-item {
+    padding: 22px 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a,
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .nav-type-text-item {
+    padding: 22px 8px;
+    font-size: 14px;
+    line-height: normal;
+  }
+
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a:hover,
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:hover > a {
+    color: var(--color-primary) !important;
+    box-shadow: inset 0 -8px 0 0 var(--color-primary);
+    border-bottom: 0;
+    padding-bottom: 22px;
+  }
+
+  /* a sub page's own children open as a dropdown under it, like the old top-level items */
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .dd {
+    top: 100%;
+    left: -15px;
+    padding-top: 50px;
+  }
+
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li.taphover > a::after,
+  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li.taphover > .nav-type-text-item::after {
+    content: "";
+    flex: none;
+    width: 6px;
+    height: 6px;
+    margin: -3px 0 0 6px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+  }
+}
