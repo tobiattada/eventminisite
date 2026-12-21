@@ -1452,8 +1452,24 @@
 }
 
 .white-card.narrow.two-up .row {
-  display: flex;
   padding: 60px 10%;
+}
+
+@media (max-width: 767px) {
+  .white-card.narrow.two-up .row {
+    display: block;             /* phones: columns stack */
+  }
+
+  .white-card.narrow.two-up .row > [class*="col-"] {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .white-card.narrow.two-up .row {
+    display: flex;              /* tablet and up: side by side */
+  }
 }
 
 .white-card.narrow.two-up .row .rich-text {
