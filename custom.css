@@ -1450,3 +1450,12 @@
 .white-card.narrow .row {
   display: flex;
 }
+
+.white-card.narrow.two-up .row {
+  display: flex;
+  padding: 60px 10%;
+}
+
+.white-card.narrow.two-up .row .rich-text {
+  padding: 0px;
+}
