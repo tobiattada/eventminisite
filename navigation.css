@@ -1,1 +1,12 @@
 /* navigation.css - navigation experiments. Load after custom.css. */
+
+/* app.css hides the platform header with these selectors (lines ~97-107). Same selectors, shown again: */
+header.page-header {
+  display: block;
+  max-width: none;
+  width: 100%;
+}
+
+.header-wrap, .navs, div.navs nav {
+  display: block;
+}
