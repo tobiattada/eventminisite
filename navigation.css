@@ -88,7 +88,7 @@
   height: auto;
   max-height: 66px;
   max-width: 380px;                  /* on narrow screens it also leaves room for the menu button */
-  max-width: min(380px, calc(100vw - 90px));
+  max-width: min(380px, calc(90vw - 90px));
 }
 
 /* the logo's text label stays for screen readers only */
