@@ -666,12 +666,17 @@ ul.user-nav {
   display: flex;
   align-items: center;
   gap: 8px;
+  float: none;
+  width: auto;
+  padding: 0;                        /* the platform adds its own padding and margins around the field and button */
   margin: 10px 10px 15px;
 }
 
 :is(.sticky-header-container, .header-wrap) .top-nav-mobile .top-search .field {
   flex: 1 1 auto;
+  float: none;
   min-width: 0;
+  margin: 0;
   box-sizing: border-box;
   padding: 10px 16px;
   border: 1px solid #C9C9C9;
@@ -685,6 +690,13 @@ ul.user-nav {
 
 :is(.sticky-header-container, .header-wrap) .top-nav-mobile .top-search .submit-button {
   flex: none;
+  float: none;
+  margin: 0;
+  position: static;                  /* the platform makes it a 40px magnifier circle with its label pushed off-screen */
+  width: auto;
+  height: auto;
+  text-indent: 0;
+  background-image: none;
   padding: 10px 20px;
   border: 0;
   border-radius: 40px;
@@ -782,4 +794,12 @@ ul.user-nav {
 /* Account / Log Out in the phone menu are hidden for now */
 .user-nav-mobile {
   display: none !important;
+}
+
+/* ---- the platform keeps a hidden copy of the menu at the bottom of <body> (.navs.-copy) to measure its height.
+   That copy is 12px wider than the screen and made the whole page scroll sideways by ~12px while the menu was open.
+   Clipping it fixes the shift; its height (what the platform measures) is unchanged. ---- */
+body > .navs.-copy {
+  overflow: hidden !important;
+  max-width: 100% !important;
 }
