@@ -778,3 +778,8 @@ ul.user-nav {
     gap: 10px;
   }
 }
+
+/* Account / Log Out in the phone menu are hidden for now */
+.user-nav-mobile {
+  display: none !important;
+}
