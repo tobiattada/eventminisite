@@ -124,6 +124,7 @@
   order: 2;
   display: flex;
   align-items: center;
+  justify-content: flex-end;
 }
 
 /* Written without the :is(.sticky-header-container, .header-wrap) scope and with extra specificity (html body …) so it also replaces
