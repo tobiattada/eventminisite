@@ -701,3 +701,44 @@ ul.user-nav {
 .sticky-header-container nav.main-nav li {
   margin-left: 20px;
 }
+
+/* ---- search box inside the phone menu (.top-nav-mobile .top-search) ---- */
+.sticky-header-container .top-nav-mobile .top-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 10px 15px;
+}
+
+.sticky-header-container .top-nav-mobile .top-search .field {
+  flex: 1 1 auto;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 10px 16px;
+  border: 1px solid #C9C9C9;
+  border-radius: 40px;
+  background: #ffffff;
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-text);
+}
+
+.sticky-header-container .top-nav-mobile .top-search .submit-button {
+  flex: none;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 40px;
+  background: var(--color-primary);
+  color: var(--color-bg-lighter);
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sticky-header-container .top-nav-mobile .top-search .submit-button:hover {
+  background: var(--color-accent);
+}
