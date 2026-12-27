@@ -105,23 +105,33 @@
   align-items: center;
 }
 
-.sticky-header-container .menu-btn {
+/* Written without the .sticky-header-container scope and with extra specificity (html body …) so it also replaces
+   the platform's own menu icon when that wrapper class is missing. */
+html body .mobile-top-wrapper-cell a.menu-btn {
   display: block !important;
-  position: relative;
-  width: 34px;
-  height: 34px;
-  margin: 0;
-  padding: 0;
+  position: relative !important;
+  box-sizing: border-box !important;
+  width: 34px !important;
+  min-width: 0 !important;
+  height: 34px !important;
+  margin: 0 !important;
+  padding: 0 !important;
   font-size: 0 !important;
+  line-height: 0 !important;
   color: transparent !important;
   text-indent: -9999px;
   overflow: hidden;
-  background:
-    linear-gradient(var(--color-primary-dark), var(--color-primary-dark)) center 10px / 18px 2px no-repeat,
-    linear-gradient(var(--color-primary-dark), var(--color-primary-dark)) center 16px / 18px 2px no-repeat,
-    linear-gradient(var(--color-primary-dark), var(--color-primary-dark)) center 22px / 18px 2px no-repeat !important;
-  border: 0;
-  border-radius: 0;
+  background-color: transparent !important;
+  background-image:
+    linear-gradient(var(--color-primary-dark), var(--color-primary-dark)),
+    linear-gradient(var(--color-primary-dark), var(--color-primary-dark)),
+    linear-gradient(var(--color-primary-dark), var(--color-primary-dark)) !important;
+  background-position: center 10px, center 16px, center 22px !important;
+  background-size: 18px 2px, 18px 2px, 18px 2px !important;
+  background-repeat: no-repeat !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
 }
 
 /* ---------- Main menu (.navs > nav.main-nav) ---------- */
@@ -288,9 +298,9 @@
   }
 
   /* hamburger -> X while the menu is open (drawn with ::before / ::after, same as .navbar__toggle) */
-  .sticky-header-container .menu-btn::before,
-  .sticky-header-container .menu-btn::after {
-    content: "";
+  html body .mobile-top-wrapper-cell a.menu-btn::before,
+  html body .mobile-top-wrapper-cell a.menu-btn::after {
+    content: "" !important;
     position: absolute;
     left: 8px;
     top: 16px;
@@ -302,16 +312,16 @@
     transition: 0.3s;
   }
 
-  .sticky-header-container:has(.navs[style*="block"]) .menu-btn {
-    background: none !important;
+  html body:has(.navs[style*="block"]) .mobile-top-wrapper-cell a.menu-btn {
+    background-image: none !important;
   }
 
-  .sticky-header-container:has(.navs[style*="block"]) .menu-btn::before {
+  html body:has(.navs[style*="block"]) .mobile-top-wrapper-cell a.menu-btn::before {
     opacity: 1;
     transform: rotate(45deg);
   }
 
-  .sticky-header-container:has(.navs[style*="block"]) .menu-btn::after {
+  html body:has(.navs[style*="block"]) .mobile-top-wrapper-cell a.menu-btn::after {
     opacity: 1;
     transform: rotate(-45deg);
   }
