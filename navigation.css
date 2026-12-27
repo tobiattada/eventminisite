@@ -98,6 +98,24 @@
   white-space: nowrap;
 }
 
+/* ---------- Phones and tablets: the logo / menu button row ---------- */
+@media (max-width: 1023px) {
+  /* the row brings its own 20px side padding, so the header bar itself has none here */
+  .sticky-header-container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  html body .mobile-top-wrapper .mobile-top-wrapper-row {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    flex: 1 1 auto;
+    padding: 20px 20px;
+  }
+}
+
 /* ---------- Menu button (phones and tablets) = hamburger ---------- */
 .sticky-header-container .mobile-top-wrapper-cell:last-child {
   order: 2;
