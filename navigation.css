@@ -543,79 +543,6 @@ nav.navbar {
   display: none !important;
 }
 
-/* ==========================================================================
-   Menu shows only the sub pages of the FIRST top-level item
-   (the HTML can't change, so the other top-level items and the first item's own label are hidden,
-   and the first item's dropdown list becomes the menu itself).
-   ========================================================================== */
-.sticky-header-container nav.main-nav .shell > ul > li:not(:first-child) {
-  display: none !important;
-}
-
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > a,
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .nav-type-text-item {
-  display: none !important;
-}
-
-/* the first item and its dropdown lose their boxes, so the sub pages become the menu items */
-.sticky-header-container nav.main-nav .shell > ul > li:first-child,
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd,
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul {
-  display: contents !important;
-}
-
-/* the sub pages look like the top-level menu items did (phones first) */
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a,
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .nav-type-text-item {
-  padding: 15px 10px;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-@media (min-width: 768px) and (max-width: 1023px) {
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a,
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .nav-type-text-item {
-    padding: 22px 10px;
-  }
-}
-
-@media (min-width: 1024px) {
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a,
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .nav-type-text-item {
-    padding: 22px 8px;
-    font-size: 14px;
-    line-height: normal;
-  }
-
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > a:hover,
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:hover > a {
-    color: var(--color-primary) !important;
-    box-shadow: inset 0 -8px 0 0 var(--color-primary);
-    border-bottom: 0;
-    padding-bottom: 22px;
-  }
-
-  /* a sub page's own children open as a dropdown under it, like the old top-level items */
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li > .dd {
-    top: 100%;
-    left: -15px;
-    padding-top: 50px;
-  }
-
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li.taphover > a::after,
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li.taphover > .nav-type-text-item::after {
-    content: "";
-    flex: none;
-    width: 6px;
-    height: 6px;
-    margin: -3px 0 0 6px;
-    border-right: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
-    transform: rotate(45deg);
-  }
-}
-
 /* Donate and Account / Search are hidden for now */
 ul.round-nav,
 ul.user-nav {
@@ -626,10 +553,10 @@ ul.user-nav {
   border-top: 0px !important;
 }
 
-/* ---- the last two menu items are buttons: last = standard (filled), second to last = outline.
+/* ---- the last two menu items (top level) are buttons: last = standard (filled), second to last = outline.
    Same font size as the other menu items (18px on phones, 14px from 1024px). ---- */
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:last-child > :is(a, .nav-type-text-item),
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
+.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item),
+.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -650,47 +577,47 @@ ul.user-nav {
 }
 
 /* last = standard button */
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:last-child > :is(a, .nav-type-text-item) {
+.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item) {
   background: var(--color-primary) !important;
   color: var(--color-bg-lighter) !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:last-child > :is(a, .nav-type-text-item):hover,
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:last-child:hover > :is(a, .nav-type-text-item) {
+.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item):hover,
+.sticky-header-container nav.main-nav .shell > ul > li:last-child:hover > :is(a, .nav-type-text-item) {
   background: var(--color-accent) !important;
   border-color: var(--color-accent);
   color: var(--color-bg-light) !important;
   box-shadow: none !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:last-child > :is(a, .nav-type-text-item):active {
+.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item):active {
   background: var(--color-primary-dark) !important;
   border-color: var(--color-primary-dark);
 }
 
 /* second to last = outline button */
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
+.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
   background: transparent !important;
   color: var(--color-primary) !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):hover,
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:nth-last-child(2):hover > :is(a, .nav-type-text-item) {
+.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):hover,
+.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2):hover > :is(a, .nav-type-text-item) {
   background: transparent !important;
   border-color: var(--color-accent);
   color: var(--color-accent) !important;
   box-shadow: none !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):active {
+.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):active {
   background: var(--color-primary-dark) !important;
   border-color: var(--color-primary-dark);
   color: var(--color-bg-lighter) !important;
 }
 
 @media (min-width: 1024px) {
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:last-child > :is(a, .nav-type-text-item),
-  .sticky-header-container nav.main-nav .shell > ul > li:first-child > .dd > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
+  .sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item),
+  .sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
     margin: 0;
     padding: 9px 21px;
     font-size: 14px;
