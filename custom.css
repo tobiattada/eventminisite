@@ -1502,3 +1502,8 @@ footer.page-footer {
   max-width: 350px;
   margin-top: 20px;
 }
+
+/* inside an open modal the arrow button is hidden */
+#modal-body .arrow-btn {
+  display: none !important;
+}
