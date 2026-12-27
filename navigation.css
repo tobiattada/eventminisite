@@ -567,7 +567,7 @@ ul.user-nav {
   border-radius: 40px;
   font-family: "Outfit", sans-serif;
   font-weight: 600;
-  font-size: 18px;
+  font-size: 14px;
   line-height: 1.3;
   text-align: center;
   white-space: nowrap;
@@ -668,4 +668,81 @@ ul.user-nav {
 
 .sticky-header-container .top-nav-mobile .top-search .submit-button:hover {
   background: var(--color-accent);
+}
+
+/* ==========================================================================
+   Phone / tablet menu = the same look as the desktop menu:
+   white background, Outfit 600 14px links in the text color, primary blue + bottom bar on hover/press,
+   no dividers or platform colors. Applies to the Account / Log Out links and the search box too.
+   ========================================================================== */
+@media (max-width: 1023px) {
+  .sticky-header-container .navs,
+  .sticky-header-container .navs .top-nav-mobile,
+  .sticky-header-container .navs nav.main-nav,
+  .sticky-header-container .navs .shell {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none;
+  }
+
+  .sticky-header-container .navs[style*="block"] {
+    background: #ffffff !important;
+  }
+
+  .sticky-header-container .navs .top-nav-mobile .shell {
+    padding: 0 !important;
+  }
+
+  .sticky-header-container .navs ul {
+    list-style: none !important;
+    margin: 0;
+    padding: 0;
+  }
+
+  .sticky-header-container .navs li {
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  /* Account / Log Out line up with the menu items */
+  .sticky-header-container .top-nav-mobile .user-nav-mobile li {
+    margin-left: 10px;
+  }
+
+  /* all menu links (the two buttons keep their own look) */
+  .sticky-header-container .top-nav-mobile a,
+  .sticky-header-container nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > a,
+  .sticky-header-container nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > .nav-type-text-item {
+    display: block;
+    padding: 15px 10px !important;
+    font-family: "Outfit", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    line-height: normal !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    text-decoration: none !important;
+    color: var(--color-text) !important;
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  .sticky-header-container .top-nav-mobile a:hover,
+  .sticky-header-container .top-nav-mobile a:active,
+  .sticky-header-container nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > a:hover,
+  .sticky-header-container nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > a:active {
+    color: var(--color-primary) !important;
+    box-shadow: inset 0 -8px 0 0 var(--color-primary);
+  }
+
+  /* even spacing between the rows of the menu */
+  .sticky-header-container .navs[style*="block"] nav.main-nav .shell > ul {
+    gap: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sticky-header-container .navs[style*="block"] nav.main-nav .shell > ul {
+    gap: 10px;
+  }
 }
