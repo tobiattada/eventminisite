@@ -11,6 +11,9 @@
 
    The platform's own header CSS isn't in app.css, so rules below use !important where the platform is likely to set the same property. */
 
+/* NOTE: rules for things INSIDE the header use :is(.sticky-header-container, .header-wrap), so they also apply on pages
+   where the platform header has no .sticky-header-container wrapper (the phone markup starts at .header-wrap). */
+
 /* ---------- Header bar ---------- */
 .sticky-header-container {
   background: #ffffff !important;
@@ -23,27 +26,27 @@
 }
 
 /* the platform wrappers around the logo and the top links disappear, so logo / nav / buttons sit in one row */
-.sticky-header-container .header-wrap,
-.sticky-header-container .header-wrap .shell,
-.sticky-header-container .mobile-top-wrapper,
-.sticky-header-container .mobile-top-wrapper-row {
+.header-wrap,
+:is(.sticky-header-container, .header-wrap) .header-wrap .shell,
+:is(.sticky-header-container, .header-wrap) .mobile-top-wrapper,
+:is(.sticky-header-container, .header-wrap) .mobile-top-wrapper-row {
   display: contents !important;
 }
 
-.sticky-header-container .shell {
+:is(.sticky-header-container, .header-wrap) .shell {
   max-width: none !important;
   width: auto !important;
   margin: 0 !important;
   padding: 0 !important;
 }
 
-.sticky-header-container ul {
+:is(.sticky-header-container, .header-wrap) ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.sticky-header-container a {
+:is(.sticky-header-container, .header-wrap) a {
   text-decoration: none;
 }
 
@@ -60,7 +63,7 @@
 }
 
 /* ---------- Logo ---------- */
-.sticky-header-container .mobile-top-wrapper-cell:first-child {
+:is(.sticky-header-container, .header-wrap) .mobile-top-wrapper-cell:first-child {
   order: 1;
   margin-right: auto;
   padding: 8px 0;
@@ -68,19 +71,19 @@
   align-items: center;
 }
 
-.sticky-header-container #logo {
+:is(.sticky-header-container, .header-wrap) #logo {
   margin: 0;
   padding: 0;
   float: none;
   width: auto;
 }
 
-.sticky-header-container #logo a {
+:is(.sticky-header-container, .header-wrap) #logo a {
   display: flex;
   align-items: center;
 }
 
-.sticky-header-container #logo img {
+:is(.sticky-header-container, .header-wrap) #logo img {
   width: auto;
   height: auto;
   max-height: 66px;
@@ -89,7 +92,7 @@
 }
 
 /* the logo's text label stays for screen readers only */
-.sticky-header-container #logo .notext {
+:is(.sticky-header-container, .header-wrap) #logo .notext {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -117,13 +120,13 @@
 }
 
 /* ---------- Menu button (phones and tablets) = hamburger ---------- */
-.sticky-header-container .mobile-top-wrapper-cell:last-child {
+:is(.sticky-header-container, .header-wrap) .mobile-top-wrapper-cell:last-child {
   order: 2;
   display: flex;
   align-items: center;
 }
 
-/* Written without the .sticky-header-container scope and with extra specificity (html body …) so it also replaces
+/* Written without the :is(.sticky-header-container, .header-wrap) scope and with extra specificity (html body …) so it also replaces
    the platform's own menu icon when that wrapper class is missing. */
 html body .mobile-top-wrapper-cell a.menu-btn {
   display: block !important;
@@ -153,7 +156,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
 }
 
 /* ---------- Main menu (.navs > nav.main-nav) ---------- */
-.sticky-header-container .navs {
+:is(.sticky-header-container, .header-wrap) .navs {
   order: 3;
   flex: 0 0 100%;
   box-sizing: border-box;
@@ -161,7 +164,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   padding: 0 0 20px;
 }
 
-.sticky-header-container nav.main-nav {
+:is(.sticky-header-container, .header-wrap) nav.main-nav {
   padding: 0 !important;
   margin: 0 !important;
   font-size: inherit !important;
@@ -169,11 +172,11 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   background: none !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul {
   display: block;
 }
 
-.sticky-header-container nav.main-nav li {
+:is(.sticky-header-container, .header-wrap) nav.main-nav li {
   position: relative;
   margin: 0;
   padding: 0;
@@ -184,8 +187,8 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   color: var(--color-text);
 }
 
-.sticky-header-container nav.main-nav li > a,
-.sticky-header-container nav.main-nav li > .nav-type-text-item {
+:is(.sticky-header-container, .header-wrap) nav.main-nav li > a,
+:is(.sticky-header-container, .header-wrap) nav.main-nav li > .nav-type-text-item {
   display: flex;
   align-items: center;
   padding: 15px 10px;
@@ -200,16 +203,16 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   column-gap: 0.28em;               /* flex drops the space between the label and the .no-wrap span */
 }
 
-.sticky-header-container nav.main-nav li > a .no-wrap {
+:is(.sticky-header-container, .header-wrap) nav.main-nav li > a .no-wrap {
   white-space: normal;
 }
 
 /* the platform's arrow sprite is replaced by a small caret */
-.sticky-header-container nav.main-nav .ico-arrow {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .ico-arrow {
   display: none !important;
 }
 
-.sticky-header-container nav.main-nav li.taphover > a::after {
+:is(.sticky-header-container, .header-wrap) nav.main-nav li.taphover > a::after {
   content: "";
   flex: none;
   width: 6px;
@@ -221,7 +224,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
 }
 
 /* dropdowns (.dd): open list on phones */
-.sticky-header-container nav.main-nav .dd {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .dd {
   display: block;
   position: static;
   width: auto;
@@ -231,12 +234,12 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   border: 0;
 }
 
-.sticky-header-container nav.main-nav .dd ul {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .dd ul {
   display: block;
 }
 
-.sticky-header-container nav.main-nav .dd li > a,
-.sticky-header-container nav.main-nav .dd li > .nav-type-text-item {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .dd li > a,
+:is(.sticky-header-container, .header-wrap) nav.main-nav .dd li > .nav-type-text-item {
   padding: 10px;
   font-weight: 300;
   font-size: 16px;
@@ -244,17 +247,17 @@ html body .mobile-top-wrapper-cell a.menu-btn {
 }
 
 /* ---------- Top links (Donate / Account / Search) ---------- */
-.sticky-header-container nav.top-nav {
+:is(.sticky-header-container, .header-wrap) nav.top-nav {
   display: none;
 }
 
-.sticky-header-container nav.top-nav .social-nav,
-.sticky-header-container .social-nav-mobile {
+:is(.sticky-header-container, .header-wrap) nav.top-nav .social-nav,
+:is(.sticky-header-container, .header-wrap) .social-nav-mobile {
   display: none !important;
 }
 
 /* Donate = the site's pill button */
-.sticky-header-container .custom-button-item a.custom-button-link {
+:is(.sticky-header-container, .header-wrap) .custom-button-item a.custom-button-link {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -270,29 +273,29 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   transition: all 0.2s ease;
 }
 
-.sticky-header-container .custom-button-item a.custom-button-link:hover {
+:is(.sticky-header-container, .header-wrap) .custom-button-item a.custom-button-link:hover {
   background: var(--color-accent);
   color: var(--color-bg-light) !important;
 }
 
-.sticky-header-container .custom-button-item a.custom-button-link i {
+:is(.sticky-header-container, .header-wrap) .custom-button-item a.custom-button-link i {
   display: none;
 }
 
 /* phone menu extras: Donate, Account, Log Out */
-.sticky-header-container .top-nav-mobile {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile {
   display: block;
   padding: 10px 0 0;
 }
 
-.sticky-header-container .top-nav-mobile .user-nav-mobile {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .user-nav-mobile {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 5px;
 }
 
-.sticky-header-container .top-nav-mobile .user-nav-mobile > li:not(.custom-button-item) a {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .user-nav-mobile > li:not(.custom-button-item) a {
   display: block;
   padding: 10px;
   font-family: "Outfit", sans-serif;
@@ -301,7 +304,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   color: var(--color-text);
 }
 
-.sticky-header-container .top-nav-mobile .custom-button-item {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .custom-button-item {
   margin: 10px 10px 5px;
 }
 
@@ -310,7 +313,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
    .navs[style*="block"] is used below as the "menu is open" state. */
 @media (max-width: 1023px) {
   /* logo and the menu button stay above the open menu */
-  .sticky-header-container .mobile-top-wrapper-cell {
+  :is(.sticky-header-container, .header-wrap) .mobile-top-wrapper-cell {
     position: relative;
     z-index: 5000;
   }
@@ -345,7 +348,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
   }
 
   /* open menu = full-screen white panel (same as .nav-menu.open) */
-  .sticky-header-container .navs[style*="block"] {
+  :is(.sticky-header-container, .header-wrap) .navs[style*="block"] {
     position: fixed;
     top: 0;
     right: 0;
@@ -359,7 +362,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     -webkit-overflow-scrolling: touch;
   }
 
-  .sticky-header-container .navs[style*="block"] nav.main-nav .shell > ul {
+  :is(.sticky-header-container, .header-wrap) .navs[style*="block"] nav.main-nav .shell > ul {
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -368,12 +371,12 @@ html body .mobile-top-wrapper-cell a.menu-btn {
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
-  .sticky-header-container .navs[style*="block"] nav.main-nav .shell > ul {
+  :is(.sticky-header-container, .header-wrap) .navs[style*="block"] nav.main-nav .shell > ul {
     gap: 30px;                        /* same as .nav-menu.open on tablets */
   }
 
-  .sticky-header-container nav.main-nav li > a,
-  .sticky-header-container nav.main-nav li > .nav-type-text-item {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav li > a,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav li > .nav-type-text-item {
     padding: 22px 10px;
   }
 }
@@ -384,15 +387,15 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     flex-wrap: nowrap;                /* logo | menu | buttons stay on one line */
   }
 
-  .sticky-header-container .mobile-top-wrapper-cell:first-child {
+  :is(.sticky-header-container, .header-wrap) .mobile-top-wrapper-cell:first-child {
     flex: none;
   }
 
-  .sticky-header-container .mobile-top-wrapper-cell:last-child {
+  :is(.sticky-header-container, .header-wrap) .mobile-top-wrapper-cell:last-child {
     display: none;                    /* no Menu button */
   }
 
-  .sticky-header-container .navs {
+  :is(.sticky-header-container, .header-wrap) .navs {
     display: block !important;        /* always open, even if the platform script hides it */
     flex: 0 1 auto;
     min-width: 0;
@@ -402,11 +405,11 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     background: none;
   }
 
-  .sticky-header-container .top-nav-mobile {
+  :is(.sticky-header-container, .header-wrap) .top-nav-mobile {
     display: none !important;
   }
 
-  .sticky-header-container nav.main-nav .shell > ul {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul {
     display: flex;
     flex-wrap: wrap;                  /* a long menu wraps to a second line inside the bar */
     justify-content: flex-end;
@@ -414,21 +417,21 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     gap: 0;
   }
 
-  .sticky-header-container nav.main-nav li > a,
-  .sticky-header-container nav.main-nav li > .nav-type-text-item {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav li > a,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav li > .nav-type-text-item {
     padding: 22px 8px;
     font-size: 14px;
     line-height: normal;
   }
 
-  .sticky-header-container nav.main-nav .shell > ul > li > a:hover,
-  .sticky-header-container nav.main-nav .shell > ul > li:hover > a {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li > a:hover,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:hover > a {
     color: var(--color-primary) !important;
     box-shadow: inset 0 -8px 0 0 var(--color-primary);
   }
 
   /* dropdown panel: white box under the item */
-  .sticky-header-container nav.main-nav .dd {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd {
     display: none;
     position: absolute;
     top: 100%;
@@ -439,19 +442,19 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     background: #ffffff;
   }
 
-  .sticky-header-container nav.main-nav li:hover > .dd,
-  .sticky-header-container nav.main-nav li:focus-within > .dd {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav li:hover > .dd,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav li:focus-within > .dd {
     display: block;
   }
 
-  .sticky-header-container nav.main-nav .dd ul {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd ul {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .sticky-header-container nav.main-nav .dd li > a,
-  .sticky-header-container nav.main-nav .dd li > .nav-type-text-item {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd li > a,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd li > .nav-type-text-item {
     padding: 0;
     font-family: "Outfit", sans-serif;
     font-weight: 300;
@@ -460,26 +463,26 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     transition: 0.3s;
   }
 
-  .sticky-header-container nav.main-nav .dd li > a:hover {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd li > a:hover {
     box-shadow: none;
     border-bottom: 5px solid var(--color-primary-dark);
     padding-bottom: 5px;
   }
 
   /* second-level panel opens to the side */
-  .sticky-header-container nav.main-nav .dd .dd {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd .dd {
     top: 0;
     left: 100%;
     padding-top: 30px;
   }
 
-  .sticky-header-container nav.main-nav .dd li.taphover > a::after {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .dd li.taphover > a::after {
     transform: rotate(-45deg);
     margin-left: auto;
   }
 
   /* Donate / Account / Search on the right */
-  .sticky-header-container nav.top-nav {
+  :is(.sticky-header-container, .header-wrap) nav.top-nav {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -488,23 +491,23 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     margin-left: 5px;
   }
 
-  .sticky-header-container nav.top-nav > ul {
+  :is(.sticky-header-container, .header-wrap) nav.top-nav > ul {
     display: flex;
     align-items: center;
     gap: 5px;
   }
 
-  .sticky-header-container nav.top-nav .custom-button-item a.custom-button-link {
+  :is(.sticky-header-container, .header-wrap) nav.top-nav .custom-button-item a.custom-button-link {
     padding: 10px 20px;
     font-size: 16px;
     line-height: 24px;
   }
 
-  .sticky-header-container .user-nav li {
+  :is(.sticky-header-container, .header-wrap) .user-nav li {
     position: relative;
   }
 
-  .sticky-header-container .user-nav a {
+  :is(.sticky-header-container, .header-wrap) .user-nav a {
     display: flex;
     align-items: center;
     padding: 22px 8px;
@@ -514,17 +517,17 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     color: var(--color-text) !important;
   }
 
-  .sticky-header-container .user-nav a:hover {
+  :is(.sticky-header-container, .header-wrap) .user-nav a:hover {
     color: var(--color-primary) !important;
     box-shadow: inset 0 -8px 0 0 var(--color-primary);
   }
 
-  .sticky-header-container .user-nav a i {
+  :is(.sticky-header-container, .header-wrap) .user-nav a i {
     display: none;                    /* the platform's icon font isn't used here */
   }
 
   /* Search = the magnifier from nav.navbar */
-  .sticky-header-container .user-nav a.search-link {
+  :is(.sticky-header-container, .header-wrap) .user-nav a.search-link {
     width: 18px;
     height: 18px;
     padding: 0;
@@ -535,7 +538,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     margin: 0 8px 0 12px;
   }
 
-  .sticky-header-container .top-search {
+  :is(.sticky-header-container, .header-wrap) .top-search {
     position: absolute;
     top: 100%;
     right: 0;
@@ -546,7 +549,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
   }
 
-  .sticky-header-container .top-search .field {
+  :is(.sticky-header-container, .header-wrap) .top-search .field {
     padding: 8px 12px;
     border: 1px solid #C9C9C9;
     border-radius: 20px;
@@ -554,7 +557,7 @@ html body .mobile-top-wrapper-cell a.menu-btn {
     font-size: 16px;
   }
 
-  .sticky-header-container .top-search .submit-button {
+  :is(.sticky-header-container, .header-wrap) .top-search .submit-button {
     padding: 8px 18px;
     border: 0;
     border-radius: 20px;
@@ -583,8 +586,8 @@ ul.user-nav {
 
 /* ---- the last two menu items (top level) are buttons: last = standard (filled), second to last = outline.
    Same font size as the other menu items (18px on phones, 14px from 1024px). ---- */
-.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item),
-.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item),
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -595,7 +598,7 @@ ul.user-nav {
   border-radius: 40px;
   font-family: "Outfit", sans-serif;
   font-weight: 600;
-  font-size: 18px;
+  font-size: 14px;
   line-height: 1.3;
   text-align: center;
   white-space: nowrap;
@@ -605,47 +608,47 @@ ul.user-nav {
 }
 
 /* last = standard button */
-.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item) {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item) {
   background: var(--color-primary) !important;
   color: var(--color-bg-lighter) !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item):hover,
-.sticky-header-container nav.main-nav .shell > ul > li:last-child:hover > :is(a, .nav-type-text-item) {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item):hover,
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:last-child:hover > :is(a, .nav-type-text-item) {
   background: var(--color-accent) !important;
   border-color: var(--color-accent);
   color: var(--color-bg-light) !important;
   box-shadow: none !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item):active {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item):active {
   background: var(--color-primary-dark) !important;
   border-color: var(--color-primary-dark);
 }
 
 /* second to last = outline button */
-.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
   background: transparent !important;
   color: var(--color-primary) !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):hover,
-.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2):hover > :is(a, .nav-type-text-item) {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):hover,
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:nth-last-child(2):hover > :is(a, .nav-type-text-item) {
   background: transparent !important;
   border-color: var(--color-accent);
   color: var(--color-accent) !important;
   box-shadow: none !important;
 }
 
-.sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):active {
+:is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item):active {
   background: var(--color-primary-dark) !important;
   border-color: var(--color-primary-dark);
   color: var(--color-bg-lighter) !important;
 }
 
 @media (min-width: 1024px) {
-  .sticky-header-container nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item),
-  .sticky-header-container nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:last-child > :is(a, .nav-type-text-item),
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:nth-last-child(2) > :is(a, .nav-type-text-item) {
     margin: 0;
     padding: 9px 21px;
     font-size: 14px;
@@ -653,19 +656,19 @@ ul.user-nav {
   }
 }
 
-.sticky-header-container nav.main-nav li {
+:is(.sticky-header-container, .header-wrap) nav.main-nav li {
   margin-left: 10px;
 }
 
 /* ---- search box inside the phone menu (.top-nav-mobile .top-search) ---- */
-.sticky-header-container .top-nav-mobile .top-search {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .top-search {
   display: flex;
   align-items: center;
   gap: 8px;
   margin: 10px 10px 15px;
 }
 
-.sticky-header-container .top-nav-mobile .top-search .field {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .top-search .field {
   flex: 1 1 auto;
   min-width: 0;
   box-sizing: border-box;
@@ -679,7 +682,7 @@ ul.user-nav {
   color: var(--color-text);
 }
 
-.sticky-header-container .top-nav-mobile .top-search .submit-button {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .top-search .submit-button {
   flex: none;
   padding: 10px 20px;
   border: 0;
@@ -694,6 +697,83 @@ ul.user-nav {
   transition: 0.2s;
 }
 
-.sticky-header-container .top-nav-mobile .top-search .submit-button:hover {
+:is(.sticky-header-container, .header-wrap) .top-nav-mobile .top-search .submit-button:hover {
   background: var(--color-accent);
+}
+
+/* ==========================================================================
+   Phone / tablet menu = the same look as the desktop menu:
+   white background, Outfit 600 14px links in the text color, primary blue + bottom bar on hover/press,
+   no dividers or platform colors. Applies to the Account / Log Out links and the search box too.
+   ========================================================================== */
+@media (max-width: 1023px) {
+  :is(.sticky-header-container, .header-wrap) .navs,
+  :is(.sticky-header-container, .header-wrap) .navs .top-nav-mobile,
+  :is(.sticky-header-container, .header-wrap) .navs nav.main-nav,
+  :is(.sticky-header-container, .header-wrap) .navs .shell {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none;
+  }
+
+  :is(.sticky-header-container, .header-wrap) .navs[style*="block"] {
+    background: #ffffff !important;
+  }
+
+  :is(.sticky-header-container, .header-wrap) .navs .top-nav-mobile .shell {
+    padding: 0 !important;
+  }
+
+  :is(.sticky-header-container, .header-wrap) .navs ul {
+    list-style: none !important;
+    margin: 0;
+    padding: 0;
+  }
+
+  :is(.sticky-header-container, .header-wrap) .navs li {
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  /* Account / Log Out line up with the menu items */
+  :is(.sticky-header-container, .header-wrap) .top-nav-mobile .user-nav-mobile li {
+    margin-left: 10px;
+  }
+
+  /* all menu links (the two buttons keep their own look) */
+  :is(.sticky-header-container, .header-wrap) .top-nav-mobile a,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > a,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > .nav-type-text-item {
+    display: block;
+    padding: 15px 10px !important;
+    font-family: "Outfit", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    line-height: normal !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    text-decoration: none !important;
+    color: var(--color-text) !important;
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  :is(.sticky-header-container, .header-wrap) .top-nav-mobile a:hover,
+  :is(.sticky-header-container, .header-wrap) .top-nav-mobile a:active,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > a:hover,
+  :is(.sticky-header-container, .header-wrap) nav.main-nav .shell > ul > li:not(:nth-last-child(-n+2)) > a:active {
+    color: var(--color-primary) !important;
+    box-shadow: inset 0 -8px 0 0 var(--color-primary);
+  }
+
+  /* even spacing between the rows of the menu */
+  :is(.sticky-header-container, .header-wrap) .navs[style*="block"] nav.main-nav .shell > ul {
+    gap: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  :is(.sticky-header-container, .header-wrap) .navs[style*="block"] nav.main-nav .shell > ul {
+    gap: 10px;
+  }
 }
